@@ -1,0 +1,4 @@
+name: Projet_réseaux
+logs:
+  file: build/rive.log
+  problems: build/problems.log

@@ -1,0 +1,2091 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:100" styleId="0:5" width="960" height="540" name="Screen1_NAT" id="0:2">
+        <LayoutComponentStyle name="Screen1 Style" id="0:5"/>
+
+        <Fill name="Background" id="0:409">
+            <SolidColor colorValue="FF0F172A" name="Color" id="0:410"/>
+        </Fill>
+
+        <!-- ============================== HUD / LABELS ============================== -->
+
+        <Text x="32" y="32" originX="0" originY="0" name="ScreenIndex" id="0:411">
+            <TextStylePaint fontSize="12" fontAssetId="0:300" letterSpacing="2" name="Index Style" id="0:400">
+                <Fill name="Fill" id="0:412"><SolidColor colorValue="FF94A3B8" name="Color" id="0:413"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:400" text="01" name="Run" id="0:414"/>
+        </Text>
+
+        <Text x="32" y="52" originX="0" originY="0" name="ScreenTitle" id="0:415">
+            <TextStylePaint fontSize="24" fontAssetId="0:301" letterSpacing="3" name="Title Style" id="0:401">
+                <Fill name="Fill" id="0:416"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:417"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:401" text="NAT" name="Run" id="0:418"/>
+        </Text>
+
+        <Shape x="32" y="94" name="TitleRule" id="0:419">
+            <Rectangle width="44" height="3" cornerRadiusTL="1.5" originX="0" name="Path" id="0:420"/>
+            <Fill name="Fill" id="0:421"><SolidColor colorValue="FFEF4444" name="Color" id="0:422"/></Fill>
+        </Shape>
+
+        <Text x="135" y="402" originX="0.5" originY="0.5" name="HostRole" id="0:423">
+            <TextStylePaint fontSize="12" fontAssetId="0:300" letterSpacing="2" name="Tag Style" id="0:402">
+                <Fill name="Fill" id="0:424"><SolidColor colorValue="FF94A3B8" name="Color" id="0:425"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:402" text="HOST" name="Run" id="0:426"/>
+        </Text>
+
+        <Text x="135" y="426" originX="0.5" originY="0.5" name="HostName" id="0:427">
+            <TextStylePaint fontSize="18" fontAssetId="0:301" letterSpacing="1" name="Name Style" id="0:403">
+                <Fill name="Fill" id="0:428"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:429"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:403" text="PC-J1" name="Run" id="0:430"/>
+        </Text>
+
+        <Text x="840" y="402" originX="0.5" originY="0.5" name="FriendRole" id="0:431">
+            <TextStylePaint fontSize="12" fontAssetId="0:300" letterSpacing="2" name="Tag Style" id="0:404">
+                <Fill name="Fill" id="0:432"><SolidColor colorValue="FF94A3B8" name="Color" id="0:433"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:404" text="FRIEND" name="Run" id="0:434"/>
+        </Text>
+
+        <Text x="840" y="426" originX="0.5" originY="0.5" name="FriendName" id="0:435">
+            <TextStylePaint fontSize="18" fontAssetId="0:301" letterSpacing="1" name="Name Style" id="0:405">
+                <Fill name="Fill" id="0:436"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:437"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:405" text="PC-J2" name="Run" id="0:438"/>
+        </Text>
+
+        <Text x="615" y="386" originX="0.5" originY="0.5" name="InternetLabel" id="0:439">
+            <TextStylePaint fontSize="16" fontAssetId="0:301" letterSpacing="2" name="Internet Style" id="0:406">
+                <Fill name="Fill" id="0:440"><SolidColor colorValue="FF94A3B8" name="Color" id="0:441"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:406" text="INTERNET" name="Run" id="0:442"/>
+        </Text>
+
+        <!-- ============================== IMPACT FX ============================== -->
+
+        <Node x="375" y="330" opacity="0" name="Spark_X" id="0:207">
+            <Shape x="0" y="0" name="SparkHalo" id="0:443">
+                <Ellipse width="54" height="54" name="Path" id="0:444"/>
+                <Fill name="Fill" id="0:445"><SolidColor colorValue="33EF4444" name="Color" id="0:446"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" rotation="0.7853982" name="SlashA" id="0:447">
+                <Rectangle width="7" height="34" cornerRadiusTL="3.5" name="Path" id="0:448"/>
+                <Fill name="Fill" id="0:449"><SolidColor colorValue="FFEF4444" name="Color" id="0:450"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" rotation="-0.7853982" name="SlashB" id="0:451">
+                <Rectangle width="7" height="34" cornerRadiusTL="3.5" name="Path" id="0:452"/>
+                <Fill name="Fill" id="0:453"><SolidColor colorValue="FFEF4444" name="Color" id="0:454"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="375" y="330" opacity="0" name="Spark_Ring" id="0:208">
+            <Shape x="0" y="0" name="Shockwave" id="0:455">
+                <Ellipse width="42" height="42" name="Path" id="0:456"/>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:457">
+                    <SolidColor colorValue="FFEF4444" name="Color" id="0:458"/>
+                </Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== PACKETS ============================== -->
+
+        <Node x="742" y="330" opacity="0" name="Packet_Red" id="0:205">
+            <Shape x="0" y="0" name="Hotspot" id="0:459">
+                <Ellipse width="6" height="6" name="Path" id="0:460"/>
+                <Fill name="Fill" id="0:461"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:462"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Core" id="0:463">
+                <Ellipse width="16" height="16" name="Path" id="0:464"/>
+                <Fill name="Fill" id="0:465"><SolidColor colorValue="FFEF4444" name="Color" id="0:466"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Orbit" id="0:467">
+                <Ellipse width="28" height="28" name="Path" id="0:468"/>
+                <Stroke thickness="3" name="Stroke" id="0:469">
+                    <SolidColor colorValue="FFEF4444" name="Color" id="0:470"/>
+                </Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Halo" id="0:471">
+                <Ellipse width="46" height="46" name="Path" id="0:472"/>
+                <Fill name="Fill" id="0:473"><SolidColor colorValue="33EF4444" name="Color" id="0:474"/></Fill>
+            </Shape>
+            <Shape x="34" y="0" name="Trail" id="0:475">
+                <Rectangle width="44" height="3" cornerRadiusTL="1.5" name="Path" id="0:476"/>
+                <Fill name="Fill" id="0:477"><SolidColor colorValue="99EF4444" name="Color" id="0:478"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="742" y="330" opacity="0" name="Packet_Green" id="0:206">
+            <Shape x="0" y="0" name="Hotspot" id="0:479">
+                <Ellipse width="6" height="6" name="Path" id="0:480"/>
+                <Fill name="Fill" id="0:481"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:482"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Core" id="0:483">
+                <Ellipse width="16" height="16" name="Path" id="0:484"/>
+                <Fill name="Fill" id="0:485"><SolidColor colorValue="FF22C55E" name="Color" id="0:486"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Orbit" id="0:487">
+                <Ellipse width="28" height="28" name="Path" id="0:488"/>
+                <Stroke thickness="3" name="Stroke" id="0:489">
+                    <SolidColor colorValue="FF22C55E" name="Color" id="0:490"/>
+                </Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Halo" id="0:491">
+                <Ellipse width="46" height="46" name="Path" id="0:492"/>
+                <Fill name="Fill" id="0:493"><SolidColor colorValue="3322C55E" name="Color" id="0:494"/></Fill>
+            </Shape>
+            <Shape x="34" y="0" name="Trail" id="0:495">
+                <Rectangle width="44" height="3" cornerRadiusTL="1.5" name="Path" id="0:496"/>
+                <Fill name="Fill" id="0:497"><SolidColor colorValue="9922C55E" name="Color" id="0:498"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== CONNECTION RINGS ============================== -->
+
+        <Node x="135" y="330" opacity="0" name="Ring_Host" id="0:209">
+            <Shape x="0" y="0" name="Ring" id="0:499">
+                <Ellipse width="100" height="100" name="Path" id="0:500"/>
+                <Stroke thickness="3" name="Stroke" id="0:501">
+                    <SolidColor colorValue="FF22C55E" name="Color" id="0:502"/>
+                </Stroke>
+            </Shape>
+        </Node>
+
+        <Node x="840" y="330" opacity="0" name="Ring_Friend" id="0:210">
+            <Shape x="0" y="0" name="Ring" id="0:503">
+                <Ellipse width="100" height="100" name="Path" id="0:504"/>
+                <Stroke thickness="3" name="Stroke" id="0:505">
+                    <SolidColor colorValue="FF22C55E" name="Color" id="0:506"/>
+                </Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== HOST PC-J1 ============================== -->
+
+        <Node x="135" y="330" name="PC-Host" id="0:507">
+            <Shape x="38" y="-46" name="CrownGlyph" id="0:508">
+                <PointsPath isClosed="true" isClockwise="true" name="Path" id="0:509">
+                    <StraightVertex x="-9" y="5" radius="1.5" id="0:510"/>
+                    <StraightVertex x="-9" y="-5" radius="1.5" id="0:511"/>
+                    <StraightVertex x="-4" y="-1" radius="1.5" id="0:512"/>
+                    <StraightVertex x="0" y="-7" radius="1.5" id="0:513"/>
+                    <StraightVertex x="4" y="-1" radius="1.5" id="0:514"/>
+                    <StraightVertex x="9" y="-5" radius="1.5" id="0:515"/>
+                    <StraightVertex x="9" y="5" radius="1.5" id="0:516"/>
+                </PointsPath>
+                <Fill name="Fill" id="0:517"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:518"/></Fill>
+            </Shape>
+
+            <Shape x="38" y="-46" name="CrownBadge" id="0:519">
+                <Rectangle width="30" height="30" cornerRadiusTL="8" name="Path" id="0:520"/>
+                <Fill name="Fill" id="0:521"><SolidColor colorValue="FF1E293B" name="Color" id="0:522"/></Fill>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:523">
+                    <SolidColor colorValue="FFF8FAFC" name="Color" id="0:524"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="10" y="-6" rotation="0.55" name="GlassGleam" id="0:525">
+                <Rectangle width="3" height="26" cornerRadiusTL="1.5" name="Path" id="0:526"/>
+                <Fill name="Fill" id="0:527"><SolidColor colorValue="B3F8FAFC" name="Color" id="0:528"/></Fill>
+            </Shape>
+
+            <Shape x="14" y="4" name="GlassPanel" id="0:529">
+                <Rectangle width="28" height="48" cornerRadiusTL="6" name="Path" id="0:530"/>
+                <Fill name="Fill" id="0:531"><SolidColor colorValue="FF0F172A" name="Color" id="0:532"/></Fill>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:533">
+                    <SolidColor colorValue="FF94A3B8" name="Color" id="0:534"/>
+                </Stroke>
+            </Shape>
+
+            <Node x="-20" y="-16" name="FanTop" id="0:535">
+                <Shape x="0" y="0" name="FanRim" id="0:536">
+                    <Ellipse width="22" height="22" name="Path" id="0:537"/>
+                    <Stroke thickness="3" name="Stroke" id="0:538">
+                        <SolidColor colorValue="FF94A3B8" name="Color" id="0:539"/>
+                    </Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:540">
+                    <Ellipse width="5" height="5" name="Path" id="0:541"/>
+                    <Fill name="Fill" id="0:542"><SolidColor colorValue="FF94A3B8" name="Color" id="0:543"/></Fill>
+                </Shape>
+            </Node>
+
+            <Node x="-20" y="14" name="FanBottom" id="0:544">
+                <Shape x="0" y="0" name="FanRim" id="0:545">
+                    <Ellipse width="22" height="22" name="Path" id="0:546"/>
+                    <Stroke thickness="3" name="Stroke" id="0:547">
+                        <SolidColor colorValue="FF94A3B8" name="Color" id="0:548"/>
+                    </Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:549">
+                    <Ellipse width="5" height="5" name="Path" id="0:550"/>
+                    <Fill name="Fill" id="0:551"><SolidColor colorValue="FF94A3B8" name="Color" id="0:552"/></Fill>
+                </Shape>
+            </Node>
+
+            <Shape x="2" y="-36" name="VentTop" id="0:553">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:554"/>
+                <Fill name="Fill" id="0:555"><SolidColor colorValue="FF334155" name="Color" id="0:556"/></Fill>
+            </Shape>
+            <Shape x="2" y="-31" name="VentMid" id="0:557">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:558"/>
+                <Fill name="Fill" id="0:559"><SolidColor colorValue="FF334155" name="Color" id="0:560"/></Fill>
+            </Shape>
+            <Shape x="2" y="-26" name="VentLow" id="0:561">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:562"/>
+                <Fill name="Fill" id="0:563"><SolidColor colorValue="FF334155" name="Color" id="0:564"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="0" name="Case" id="0:565">
+                <Rectangle width="84" height="84" cornerRadiusTL="16" name="Path" id="0:566"/>
+                <Fill name="Fill" id="0:567"><SolidColor colorValue="FF1E293B" name="Color" id="0:568"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:569">
+                    <SolidColor colorValue="FF94A3B8" name="Color" id="0:201"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="-22" y="45" name="FootLeft" id="0:570">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:571"/>
+                <Fill name="Fill" id="0:572"><SolidColor colorValue="FF94A3B8" name="Color" id="0:573"/></Fill>
+            </Shape>
+            <Shape x="22" y="45" name="FootRight" id="0:574">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:575"/>
+                <Fill name="Fill" id="0:576"><SolidColor colorValue="FF94A3B8" name="Color" id="0:577"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== FRIEND PC-J2 ============================== -->
+
+        <Node x="840" y="330" name="PC-Friend" id="0:578">
+            <Shape x="10" y="-6" rotation="0.55" name="GlassGleam" id="0:579">
+                <Rectangle width="3" height="26" cornerRadiusTL="1.5" name="Path" id="0:580"/>
+                <Fill name="Fill" id="0:581"><SolidColor colorValue="B3F8FAFC" name="Color" id="0:582"/></Fill>
+            </Shape>
+
+            <Shape x="14" y="4" name="GlassPanel" id="0:583">
+                <Rectangle width="28" height="48" cornerRadiusTL="6" name="Path" id="0:584"/>
+                <Fill name="Fill" id="0:585"><SolidColor colorValue="FF0F172A" name="Color" id="0:586"/></Fill>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:587">
+                    <SolidColor colorValue="FF94A3B8" name="Color" id="0:588"/>
+                </Stroke>
+            </Shape>
+
+            <Node x="-20" y="-16" name="FanTop" id="0:589">
+                <Shape x="0" y="0" name="FanRim" id="0:590">
+                    <Ellipse width="22" height="22" name="Path" id="0:591"/>
+                    <Stroke thickness="3" name="Stroke" id="0:592">
+                        <SolidColor colorValue="FF94A3B8" name="Color" id="0:593"/>
+                    </Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:594">
+                    <Ellipse width="5" height="5" name="Path" id="0:595"/>
+                    <Fill name="Fill" id="0:596"><SolidColor colorValue="FF94A3B8" name="Color" id="0:597"/></Fill>
+                </Shape>
+            </Node>
+
+            <Node x="-20" y="14" name="FanBottom" id="0:598">
+                <Shape x="0" y="0" name="FanRim" id="0:599">
+                    <Ellipse width="22" height="22" name="Path" id="0:600"/>
+                    <Stroke thickness="3" name="Stroke" id="0:601">
+                        <SolidColor colorValue="FF94A3B8" name="Color" id="0:602"/>
+                    </Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:603">
+                    <Ellipse width="5" height="5" name="Path" id="0:604"/>
+                    <Fill name="Fill" id="0:605"><SolidColor colorValue="FF94A3B8" name="Color" id="0:606"/></Fill>
+                </Shape>
+            </Node>
+
+            <Shape x="2" y="-36" name="VentTop" id="0:607">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:608"/>
+                <Fill name="Fill" id="0:609"><SolidColor colorValue="FF334155" name="Color" id="0:610"/></Fill>
+            </Shape>
+            <Shape x="2" y="-31" name="VentMid" id="0:611">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:612"/>
+                <Fill name="Fill" id="0:613"><SolidColor colorValue="FF334155" name="Color" id="0:614"/></Fill>
+            </Shape>
+            <Shape x="2" y="-26" name="VentLow" id="0:615">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:616"/>
+                <Fill name="Fill" id="0:617"><SolidColor colorValue="FF334155" name="Color" id="0:618"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="0" name="Case" id="0:619">
+                <Rectangle width="84" height="84" cornerRadiusTL="16" name="Path" id="0:620"/>
+                <Fill name="Fill" id="0:621"><SolidColor colorValue="FF1E293B" name="Color" id="0:622"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:623">
+                    <SolidColor colorValue="FF94A3B8" name="Color" id="0:202"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="-22" y="45" name="FootLeft" id="0:624">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:625"/>
+                <Fill name="Fill" id="0:626"><SolidColor colorValue="FF94A3B8" name="Color" id="0:627"/></Fill>
+            </Shape>
+            <Shape x="22" y="45" name="FootRight" id="0:628">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:629"/>
+                <Fill name="Fill" id="0:630"><SolidColor colorValue="FF94A3B8" name="Color" id="0:631"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== FIREWALL GATE ============================== -->
+
+        <Node x="435" y="310" name="FW-Gate" id="0:632">
+            <Text x="0" y="-64" originX="0.5" originY="0.5" name="FWLabel" id="0:633">
+                <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="1" name="FW Style" id="0:407">
+                    <Fill name="Fill" id="0:634"><SolidColor colorValue="FFF59E0B" name="Color" id="0:635"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:407" text="FW" name="Run" id="0:636"/>
+            </Text>
+
+            <Shape x="0" y="-64" name="FWChip" id="0:637">
+                <Rectangle width="44" height="22" cornerRadiusTL="6" name="Path" id="0:638"/>
+                <Fill name="Fill" id="0:639"><SolidColor colorValue="FF0F172A" name="Color" id="0:640"/></Fill>
+                <Stroke thickness="3" name="Border" id="0:641">
+                    <SolidColor colorValue="FFF59E0B" name="Color" id="0:642"/>
+                </Stroke>
+            </Shape>
+
+            <Node x="0" y="16" opacity="0" name="PortGlow" id="0:204">
+                <Shape x="0" y="0" name="GlowOuter" id="0:643">
+                    <Ellipse width="78" height="66" name="Path" id="0:644"/>
+                    <Fill name="Fill" id="0:645"><SolidColor colorValue="1422C55E" name="Color" id="0:646"/></Fill>
+                </Shape>
+                <Shape x="0" y="0" name="GlowInner" id="0:647">
+                    <Ellipse width="56" height="46" name="Path" id="0:648"/>
+                    <Fill name="Fill" id="0:649"><SolidColor colorValue="2922C55E" name="Color" id="0:650"/></Fill>
+                </Shape>
+            </Node>
+
+            <Shape x="0" y="16" name="Port" id="0:651">
+                <Rectangle width="34" height="24" cornerRadiusTL="7" name="Path" id="0:652"/>
+                <Fill name="Fill" id="0:653"><SolidColor colorValue="FF0F172A" name="Color" id="0:654"/></Fill>
+                <Stroke thickness="3" name="Border" id="0:655">
+                    <SolidColor colorValue="FFF59E0B" name="Color" id="0:203"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="-8" y="20" name="PinLeft" id="0:656">
+                <Rectangle width="3" height="6" cornerRadiusTL="1.5" name="Path" id="0:657"/>
+                <Fill name="Fill" id="0:658"><SolidColor colorValue="FF94A3B8" name="Color" id="0:659"/></Fill>
+            </Shape>
+            <Shape x="0" y="20" name="PinMid" id="0:660">
+                <Rectangle width="3" height="6" cornerRadiusTL="1.5" name="Path" id="0:661"/>
+                <Fill name="Fill" id="0:662"><SolidColor colorValue="FF94A3B8" name="Color" id="0:663"/></Fill>
+            </Shape>
+            <Shape x="8" y="20" name="PinRight" id="0:664">
+                <Rectangle width="3" height="6" cornerRadiusTL="1.5" name="Path" id="0:665"/>
+                <Fill name="Fill" id="0:666"><SolidColor colorValue="FF94A3B8" name="Color" id="0:667"/></Fill>
+            </Shape>
+
+            <Shape x="-17" y="0" name="RailLeft" id="0:668">
+                <Rectangle width="3" height="132" cornerRadiusTL="1.5" name="Path" id="0:669"/>
+                <Fill name="Fill" id="0:670"><SolidColor colorValue="4DF59E0B" name="Color" id="0:671"/></Fill>
+            </Shape>
+            <Shape x="17" y="0" name="RailRight" id="0:672">
+                <Rectangle width="3" height="132" cornerRadiusTL="1.5" name="Path" id="0:673"/>
+                <Fill name="Fill" id="0:674"><SolidColor colorValue="4DF59E0B" name="Color" id="0:675"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="-40" name="RungTop" id="0:676">
+                <Rectangle width="36" height="3" cornerRadiusTL="1.5" name="Path" id="0:677"/>
+                <Fill name="Fill" id="0:678"><SolidColor colorValue="80F59E0B" name="Color" id="0:679"/></Fill>
+            </Shape>
+            <Shape x="0" y="48" name="RungMid" id="0:680">
+                <Rectangle width="36" height="3" cornerRadiusTL="1.5" name="Path" id="0:681"/>
+                <Fill name="Fill" id="0:682"><SolidColor colorValue="80F59E0B" name="Color" id="0:683"/></Fill>
+            </Shape>
+            <Shape x="0" y="70" name="RungLow" id="0:684">
+                <Rectangle width="36" height="3" cornerRadiusTL="1.5" name="Path" id="0:685"/>
+                <Fill name="Fill" id="0:686"><SolidColor colorValue="80F59E0B" name="Color" id="0:687"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="0" name="GateFrame" id="0:688">
+                <Rectangle width="56" height="176" cornerRadiusTL="12" name="Path" id="0:689"/>
+                <Fill name="Fill" id="0:690"><SolidColor colorValue="1AF59E0B" name="Color" id="0:691"/></Fill>
+                <Stroke thickness="3" join="round" name="Border" id="0:692">
+                    <SolidColor colorValue="FFF59E0B" name="Color" id="0:693"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="0" y="0" name="GateGlow" id="0:694">
+                <Ellipse width="108" height="196" name="Path" id="0:695"/>
+                <Fill name="Fill" id="0:696"><SolidColor colorValue="1AF59E0B" name="Color" id="0:697"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== NAT WALL ============================== -->
+
+        <Node x="315" y="310" name="NAT_Wall" id="0:200">
+            <Text x="0" y="0" originX="0.5" originY="0.5" name="NATLabel" id="0:698">
+                <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="1" name="NAT Style" id="0:408">
+                    <Fill name="Fill" id="0:699"><SolidColor colorValue="FFEF4444" name="Color" id="0:700"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:408" text="NAT" name="Run" id="0:701"/>
+            </Text>
+
+            <Shape x="0" y="0" name="NATChip" id="0:702">
+                <Rectangle width="64" height="26" cornerRadiusTL="7" name="Path" id="0:703"/>
+                <Fill name="Fill" id="0:704"><SolidColor colorValue="FF0F172A" name="Color" id="0:705"/></Fill>
+                <Stroke thickness="3" name="Border" id="0:706">
+                    <SolidColor colorValue="FFEF4444" name="Color" id="0:707"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="0" y="-54" name="Mortar1" id="0:708">
+                <Rectangle width="100" height="3" cornerRadiusTL="1.5" name="Path" id="0:709"/>
+                <Fill name="Fill" id="0:710"><SolidColor colorValue="FFEF4444" name="Color" id="0:711"/></Fill>
+            </Shape>
+            <Shape x="0" y="-27" name="Mortar2" id="0:712">
+                <Rectangle width="100" height="3" cornerRadiusTL="1.5" name="Path" id="0:713"/>
+                <Fill name="Fill" id="0:714"><SolidColor colorValue="FFEF4444" name="Color" id="0:715"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Mortar3" id="0:716">
+                <Rectangle width="100" height="3" cornerRadiusTL="1.5" name="Path" id="0:717"/>
+                <Fill name="Fill" id="0:718"><SolidColor colorValue="FFEF4444" name="Color" id="0:719"/></Fill>
+            </Shape>
+            <Shape x="0" y="27" name="Mortar4" id="0:720">
+                <Rectangle width="100" height="3" cornerRadiusTL="1.5" name="Path" id="0:721"/>
+                <Fill name="Fill" id="0:722"><SolidColor colorValue="FFEF4444" name="Color" id="0:723"/></Fill>
+            </Shape>
+            <Shape x="0" y="54" name="Mortar5" id="0:724">
+                <Rectangle width="100" height="3" cornerRadiusTL="1.5" name="Path" id="0:725"/>
+                <Fill name="Fill" id="0:726"><SolidColor colorValue="FFEF4444" name="Color" id="0:727"/></Fill>
+            </Shape>
+
+            <Shape x="20" y="-68" name="Joint1" id="0:728">
+                <Rectangle width="3" height="21" cornerRadiusTL="1.5" name="Path" id="0:729"/>
+                <Fill name="Fill" id="0:730"><SolidColor colorValue="FFEF4444" name="Color" id="0:731"/></Fill>
+            </Shape>
+            <Shape x="-20" y="-40.5" name="Joint2" id="0:732">
+                <Rectangle width="3" height="21" cornerRadiusTL="1.5" name="Path" id="0:733"/>
+                <Fill name="Fill" id="0:734"><SolidColor colorValue="FFEF4444" name="Color" id="0:735"/></Fill>
+            </Shape>
+            <Shape x="20" y="-13.5" name="Joint3" id="0:736">
+                <Rectangle width="3" height="21" cornerRadiusTL="1.5" name="Path" id="0:737"/>
+                <Fill name="Fill" id="0:738"><SolidColor colorValue="FFEF4444" name="Color" id="0:739"/></Fill>
+            </Shape>
+            <Shape x="-20" y="13.5" name="Joint4" id="0:740">
+                <Rectangle width="3" height="21" cornerRadiusTL="1.5" name="Path" id="0:741"/>
+                <Fill name="Fill" id="0:742"><SolidColor colorValue="FFEF4444" name="Color" id="0:743"/></Fill>
+            </Shape>
+            <Shape x="20" y="40.5" name="Joint5" id="0:744">
+                <Rectangle width="3" height="21" cornerRadiusTL="1.5" name="Path" id="0:745"/>
+                <Fill name="Fill" id="0:746"><SolidColor colorValue="FFEF4444" name="Color" id="0:747"/></Fill>
+            </Shape>
+            <Shape x="-20" y="68" name="Joint6" id="0:748">
+                <Rectangle width="3" height="21" cornerRadiusTL="1.5" name="Path" id="0:749"/>
+                <Fill name="Fill" id="0:750"><SolidColor colorValue="FFEF4444" name="Color" id="0:751"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="0" name="WallBody" id="0:752">
+                <Rectangle width="108" height="164" cornerRadiusTL="9" name="Path" id="0:753"/>
+                <Fill name="Fill" id="0:754"><SolidColor colorValue="1AEF4444" name="Color" id="0:755"/></Fill>
+                <Stroke thickness="3" join="round" name="Border" id="0:756">
+                    <SolidColor colorValue="FFEF4444" name="Color" id="0:757"/>
+                </Stroke>
+            </Shape>
+
+            <Shape x="0" y="86" name="WallBase" id="0:758">
+                <Rectangle width="116" height="6" cornerRadiusTL="3" name="Path" id="0:759"/>
+                <Fill name="Fill" id="0:760"><SolidColor colorValue="FFEF4444" name="Color" id="0:761"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="0" name="WallGlow" id="0:762">
+                <Ellipse width="140" height="200" name="Path" id="0:763"/>
+                <Fill name="Fill" id="0:764"><SolidColor colorValue="1FEF4444" name="Color" id="0:765"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== INTERNET CLOUD ============================== -->
+
+        <Node x="615" y="300" name="Internet-Cloud" id="0:766">
+            <Shape x="0" y="2" name="NetworkLine" id="0:767">
+                <Rectangle width="46" height="3" cornerRadiusTL="1.5" name="Path" id="0:768"/>
+                <Fill name="Fill" id="0:769"><SolidColor colorValue="FF334155" name="Color" id="0:770"/></Fill>
+            </Shape>
+            <Shape x="-30" y="2" name="NodeLeft" id="0:771">
+                <Ellipse width="8" height="8" name="Path" id="0:772"/>
+                <Fill name="Fill" id="0:773"><SolidColor colorValue="FF94A3B8" name="Color" id="0:774"/></Fill>
+            </Shape>
+            <Shape x="-8" y="-10" name="NodeTop" id="0:775">
+                <Ellipse width="8" height="8" name="Path" id="0:776"/>
+                <Fill name="Fill" id="0:777"><SolidColor colorValue="FF94A3B8" name="Color" id="0:778"/></Fill>
+            </Shape>
+            <Shape x="20" y="-6" name="NodeRight" id="0:779">
+                <Ellipse width="8" height="8" name="Path" id="0:780"/>
+                <Fill name="Fill" id="0:781"><SolidColor colorValue="FF94A3B8" name="Color" id="0:782"/></Fill>
+            </Shape>
+
+            <Shape x="0" y="0" name="Cloud" id="0:783">
+                <PointsPath isClosed="true" isClockwise="true" name="Path" id="0:784">
+                    <StraightVertex x="-95" y="30" radius="14" id="0:785"/>
+                    <StraightVertex x="-95" y="5" radius="14" id="0:786"/>
+                    <StraightVertex x="-78" y="-18" radius="14" id="0:787"/>
+                    <StraightVertex x="-55" y="-26" radius="14" id="0:788"/>
+                    <StraightVertex x="-40" y="-48" radius="16" id="0:789"/>
+                    <StraightVertex x="-10" y="-58" radius="18" id="0:790"/>
+                    <StraightVertex x="18" y="-50" radius="16" id="0:791"/>
+                    <StraightVertex x="32" y="-32" radius="14" id="0:792"/>
+                    <StraightVertex x="55" y="-28" radius="14" id="0:793"/>
+                    <StraightVertex x="75" y="-10" radius="14" id="0:794"/>
+                    <StraightVertex x="82" y="12" radius="14" id="0:795"/>
+                    <StraightVertex x="78" y="32" radius="14" id="0:796"/>
+                    <StraightVertex x="55" y="42" radius="12" id="0:797"/>
+                    <StraightVertex x="-70" y="42" radius="12" id="0:798"/>
+                </PointsPath>
+                <Fill name="Fill" id="0:799"><SolidColor colorValue="FF1E293B" name="Color" id="0:800"/></Fill>
+                <Stroke thickness="3" join="round" name="Border" id="0:801">
+                    <SolidColor colorValue="FF94A3B8" name="Color" id="0:802"/>
+                </Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== LINK + GRID ============================== -->
+
+        <Node x="490" y="330" opacity="0" name="LinkPulse" id="0:211">
+            <Shape x="0" y="0" name="PulseLine" id="0:803">
+                <Rectangle width="600" height="3" cornerRadiusTL="1.5" name="Path" id="0:804"/>
+                <Fill name="Fill" id="0:805"><SolidColor colorValue="B322C55E" name="Color" id="0:806"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="PulseGlow" id="0:807">
+                <Rectangle width="600" height="11" cornerRadiusTL="5.5" name="Path" id="0:808"/>
+                <Fill name="Fill" id="0:809"><SolidColor colorValue="3322C55E" name="Color" id="0:810"/></Fill>
+            </Shape>
+        </Node>
+
+        <Shape x="490" y="330" name="NetworkLink" id="0:811">
+            <Rectangle width="620" height="3" cornerRadiusTL="1.5" name="Path" id="0:812"/>
+            <Fill name="Fill" id="0:813"><SolidColor colorValue="FF334155" name="Color" id="0:814"/></Fill>
+        </Shape>
+
+        <Shape x="20" y="0" name="GridV1" id="0:815"><Rectangle width="1" height="540" name="Path" id="0:816"/><Fill name="Fill" id="0:817"><SolidColor colorValue="26334155" name="Color" id="0:818"/></Fill></Shape>
+        <Shape x="60" y="0" name="GridV2" id="0:819"><Rectangle width="1" height="540" name="Path" id="0:820"/><Fill name="Fill" id="0:821"><SolidColor colorValue="26334155" name="Color" id="0:822"/></Fill></Shape>
+        <Shape x="100" y="0" name="GridV3" id="0:823"><Rectangle width="1" height="540" name="Path" id="0:824"/><Fill name="Fill" id="0:825"><SolidColor colorValue="26334155" name="Color" id="0:826"/></Fill></Shape>
+        <Shape x="140" y="0" name="GridV4" id="0:827"><Rectangle width="1" height="540" name="Path" id="0:828"/><Fill name="Fill" id="0:829"><SolidColor colorValue="26334155" name="Color" id="0:830"/></Fill></Shape>
+        <Shape x="180" y="0" name="GridV5" id="0:831"><Rectangle width="1" height="540" name="Path" id="0:832"/><Fill name="Fill" id="0:833"><SolidColor colorValue="26334155" name="Color" id="0:834"/></Fill></Shape>
+        <Shape x="220" y="0" name="GridV6" id="0:835"><Rectangle width="1" height="540" name="Path" id="0:836"/><Fill name="Fill" id="0:837"><SolidColor colorValue="26334155" name="Color" id="0:838"/></Fill></Shape>
+        <Shape x="260" y="0" name="GridV7" id="0:839"><Rectangle width="1" height="540" name="Path" id="0:840"/><Fill name="Fill" id="0:841"><SolidColor colorValue="26334155" name="Color" id="0:842"/></Fill></Shape>
+        <Shape x="300" y="0" name="GridV8" id="0:843"><Rectangle width="1" height="540" name="Path" id="0:844"/><Fill name="Fill" id="0:845"><SolidColor colorValue="26334155" name="Color" id="0:846"/></Fill></Shape>
+        <Shape x="340" y="0" name="GridV9" id="0:847"><Rectangle width="1" height="540" name="Path" id="0:848"/><Fill name="Fill" id="0:849"><SolidColor colorValue="26334155" name="Color" id="0:850"/></Fill></Shape>
+        <Shape x="380" y="0" name="GridV10" id="0:851"><Rectangle width="1" height="540" name="Path" id="0:852"/><Fill name="Fill" id="0:853"><SolidColor colorValue="26334155" name="Color" id="0:854"/></Fill></Shape>
+        <Shape x="420" y="0" name="GridV11" id="0:855"><Rectangle width="1" height="540" name="Path" id="0:856"/><Fill name="Fill" id="0:857"><SolidColor colorValue="26334155" name="Color" id="0:858"/></Fill></Shape>
+        <Shape x="460" y="0" name="GridV12" id="0:859"><Rectangle width="1" height="540" name="Path" id="0:860"/><Fill name="Fill" id="0:861"><SolidColor colorValue="26334155" name="Color" id="0:862"/></Fill></Shape>
+        <Shape x="500" y="0" name="GridV13" id="0:863"><Rectangle width="1" height="540" name="Path" id="0:864"/><Fill name="Fill" id="0:865"><SolidColor colorValue="26334155" name="Color" id="0:866"/></Fill></Shape>
+        <Shape x="540" y="0" name="GridV14" id="0:867"><Rectangle width="1" height="540" name="Path" id="0:868"/><Fill name="Fill" id="0:869"><SolidColor colorValue="26334155" name="Color" id="0:870"/></Fill></Shape>
+        <Shape x="580" y="0" name="GridV15" id="0:871"><Rectangle width="1" height="540" name="Path" id="0:872"/><Fill name="Fill" id="0:873"><SolidColor colorValue="26334155" name="Color" id="0:874"/></Fill></Shape>
+        <Shape x="620" y="0" name="GridV16" id="0:875"><Rectangle width="1" height="540" name="Path" id="0:876"/><Fill name="Fill" id="0:877"><SolidColor colorValue="26334155" name="Color" id="0:878"/></Fill></Shape>
+        <Shape x="660" y="0" name="GridV17" id="0:879"><Rectangle width="1" height="540" name="Path" id="0:880"/><Fill name="Fill" id="0:881"><SolidColor colorValue="26334155" name="Color" id="0:882"/></Fill></Shape>
+        <Shape x="700" y="0" name="GridV18" id="0:883"><Rectangle width="1" height="540" name="Path" id="0:884"/><Fill name="Fill" id="0:885"><SolidColor colorValue="26334155" name="Color" id="0:886"/></Fill></Shape>
+        <Shape x="740" y="0" name="GridV19" id="0:887"><Rectangle width="1" height="540" name="Path" id="0:888"/><Fill name="Fill" id="0:889"><SolidColor colorValue="26334155" name="Color" id="0:890"/></Fill></Shape>
+        <Shape x="780" y="0" name="GridV20" id="0:891"><Rectangle width="1" height="540" name="Path" id="0:892"/><Fill name="Fill" id="0:893"><SolidColor colorValue="26334155" name="Color" id="0:894"/></Fill></Shape>
+        <Shape x="820" y="0" name="GridV21" id="0:895"><Rectangle width="1" height="540" name="Path" id="0:896"/><Fill name="Fill" id="0:897"><SolidColor colorValue="26334155" name="Color" id="0:898"/></Fill></Shape>
+        <Shape x="860" y="0" name="GridV22" id="0:899"><Rectangle width="1" height="540" name="Path" id="0:900"/><Fill name="Fill" id="0:901"><SolidColor colorValue="26334155" name="Color" id="0:902"/></Fill></Shape>
+        <Shape x="900" y="0" name="GridV23" id="0:903"><Rectangle width="1" height="540" name="Path" id="0:904"/><Fill name="Fill" id="0:905"><SolidColor colorValue="26334155" name="Color" id="0:906"/></Fill></Shape>
+        <Shape x="940" y="0" name="GridV24" id="0:907"><Rectangle width="1" height="540" name="Path" id="0:908"/><Fill name="Fill" id="0:909"><SolidColor colorValue="26334155" name="Color" id="0:910"/></Fill></Shape>
+
+        <Shape x="0" y="20" name="GridH1" id="0:911"><Rectangle width="960" height="1" name="Path" id="0:912"/><Fill name="Fill" id="0:913"><SolidColor colorValue="26334155" name="Color" id="0:914"/></Fill></Shape>
+        <Shape x="0" y="60" name="GridH2" id="0:915"><Rectangle width="960" height="1" name="Path" id="0:916"/><Fill name="Fill" id="0:917"><SolidColor colorValue="26334155" name="Color" id="0:918"/></Fill></Shape>
+        <Shape x="0" y="100" name="GridH3" id="0:919"><Rectangle width="960" height="1" name="Path" id="0:920"/><Fill name="Fill" id="0:921"><SolidColor colorValue="26334155" name="Color" id="0:922"/></Fill></Shape>
+        <Shape x="0" y="140" name="GridH4" id="0:923"><Rectangle width="960" height="1" name="Path" id="0:924"/><Fill name="Fill" id="0:925"><SolidColor colorValue="26334155" name="Color" id="0:926"/></Fill></Shape>
+        <Shape x="0" y="180" name="GridH5" id="0:927"><Rectangle width="960" height="1" name="Path" id="0:928"/><Fill name="Fill" id="0:929"><SolidColor colorValue="26334155" name="Color" id="0:930"/></Fill></Shape>
+        <Shape x="0" y="220" name="GridH6" id="0:931"><Rectangle width="960" height="1" name="Path" id="0:932"/><Fill name="Fill" id="0:933"><SolidColor colorValue="26334155" name="Color" id="0:934"/></Fill></Shape>
+        <Shape x="0" y="260" name="GridH7" id="0:935"><Rectangle width="960" height="1" name="Path" id="0:936"/><Fill name="Fill" id="0:937"><SolidColor colorValue="26334155" name="Color" id="0:938"/></Fill></Shape>
+        <Shape x="0" y="300" name="GridH8" id="0:939"><Rectangle width="960" height="1" name="Path" id="0:940"/><Fill name="Fill" id="0:941"><SolidColor colorValue="26334155" name="Color" id="0:942"/></Fill></Shape>
+        <Shape x="0" y="340" name="GridH9" id="0:943"><Rectangle width="960" height="1" name="Path" id="0:944"/><Fill name="Fill" id="0:945"><SolidColor colorValue="26334155" name="Color" id="0:946"/></Fill></Shape>
+        <Shape x="0" y="380" name="GridH10" id="0:947"><Rectangle width="960" height="1" name="Path" id="0:948"/><Fill name="Fill" id="0:949"><SolidColor colorValue="26334155" name="Color" id="0:950"/></Fill></Shape>
+        <Shape x="0" y="420" name="GridH11" id="0:951"><Rectangle width="960" height="1" name="Path" id="0:952"/><Fill name="Fill" id="0:953"><SolidColor colorValue="26334155" name="Color" id="0:954"/></Fill></Shape>
+        <Shape x="0" y="460" name="GridH12" id="0:955"><Rectangle width="960" height="1" name="Path" id="0:956"/><Fill name="Fill" id="0:957"><SolidColor colorValue="26334155" name="Color" id="0:958"/></Fill></Shape>
+        <Shape x="0" y="500" name="GridH13" id="0:959"><Rectangle width="960" height="1" name="Path" id="0:960"/><Fill name="Fill" id="0:961"><SolidColor colorValue="26334155" name="Color" id="0:962"/></Fill></Shape>
+
+        <!-- ============================== STATE MACHINE ============================== -->
+
+        <StateMachine name="SM_Main" id="0:100">
+            <StateMachineBool name="isIPv6" id="0:101" value="false"/>
+            <StateMachineTrigger name="sendPacket" id="0:102"/>
+
+            <StateMachineLayer name="Main" id="0:103">
+                <AnyState x="140" y="-160" id="0:963">
+                    <StateTransition stateToId="0:112" duration="80" interpolationType="linear" id="0:964">
+                        <TransitionTriggerCondition inputId="0:102" id="0:965"/>
+                        <TransitionBoolCondition inputId="0:101" opValue="notEqual" id="0:966"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:113" duration="80" interpolationType="linear" id="0:967">
+                        <TransitionTriggerCondition inputId="0:102" id="0:968"/>
+                        <TransitionBoolCondition inputId="0:101" opValue="equal" id="0:969"/>
+                    </StateTransition>
+                </AnyState>
+
+                <ExitState x="1100" y="-160" id="0:970"/>
+
+                <EntryState x="140" y="40" id="0:971">
+                    <StateTransition stateToId="0:110" id="0:972"/>
+                </EntryState>
+
+                <AnimationState x="320" y="40" animationId="0:120" id="0:110">
+                    <StateTransition stateToId="0:111" duration="500" interpolationType="cubic" enableEarlyExit="true" id="0:973">
+                        <TransitionBoolCondition inputId="0:101" opValue="equal" id="0:974"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:975"/>
+                    </StateTransition>
+                </AnimationState>
+
+                <AnimationState x="520" y="40" animationId="0:121" id="0:111">
+                    <StateTransition stateToId="0:110" duration="450" interpolationType="cubic" enableEarlyExit="true" id="0:976">
+                        <TransitionBoolCondition inputId="0:101" opValue="notEqual" id="0:977"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:978"/>
+                    </StateTransition>
+                </AnimationState>
+
+                <AnimationState x="720" y="40" animationId="0:122" id="0:112">
+                    <StateTransition stateToId="0:110" duration="180" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100" id="0:979"/>
+                </AnimationState>
+
+                <AnimationState x="920" y="40" animationId="0:123" id="0:113">
+                    <StateTransition stateToId="0:111" duration="180" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100" id="0:980"/>
+                </AnimationState>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <!-- ============================== ANIMATIONS ============================== -->
+
+        <LinearAnimation duration="1" name="S1_IPv4_Idle" id="0:120">
+            <KeyedObject objectId="0:200" id="0:981">
+                <KeyedProperty property="x" id="0:982"><KeyFrameDouble value="315" frame="0" interpolationType="hold" id="0:983"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:984"><KeyFrameDouble value="310" frame="0" interpolationType="hold" id="0:985"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:986"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:987"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:203" id="0:988">
+                <KeyedProperty property="colorValue" id="0:989"><KeyFrameColor value="FFF59E0B" frame="0" interpolationType="hold" id="0:990"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:204" id="0:991">
+                <KeyedProperty property="opacity" id="0:992"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:993"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:994"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:995"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:996"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:997"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:205" id="0:998">
+                <KeyedProperty property="x" id="0:999"><KeyFrameDouble value="742" frame="0" interpolationType="hold" id="0:1000"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1001"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1002"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1003"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1004"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1005"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1006"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1007"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1008"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:206" id="0:1009">
+                <KeyedProperty property="x" id="0:1010"><KeyFrameDouble value="742" frame="0" interpolationType="hold" id="0:1011"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1012"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1013"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1014"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1015"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1016"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1017"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1018"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1019"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:207" id="0:1020">
+                <KeyedProperty property="opacity" id="0:1021"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1022"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1023"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1024"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1025"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1026"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:208" id="0:1027">
+                <KeyedProperty property="opacity" id="0:1028"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1029"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1030"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1031"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1032"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1033"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:209" id="0:1034">
+                <KeyedProperty property="opacity" id="0:1035"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1036"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1037"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1038"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1039"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1040"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:210" id="0:1041">
+                <KeyedProperty property="opacity" id="0:1042"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1043"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1044"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1045"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1046"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1047"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:201" id="0:1048">
+                <KeyedProperty property="colorValue" id="0:1049"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:1050"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:202" id="0:1051">
+                <KeyedProperty property="colorValue" id="0:1052"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:1053"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:211" id="0:1054">
+                <KeyedProperty property="opacity" id="0:1055"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1056"/></KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="1" name="S1_IPv6_Idle" id="0:121">
+            <KeyedObject objectId="0:200" id="0:1057">
+                <KeyedProperty property="x" id="0:1058"><KeyFrameDouble value="315" frame="0" interpolationType="hold" id="0:1059"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1060"><KeyFrameDouble value="520" frame="0" interpolationType="hold" id="0:1061"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1062"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1063"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:203" id="0:1064">
+                <KeyedProperty property="colorValue" id="0:1065"><KeyFrameColor value="FF22C55E" frame="0" interpolationType="hold" id="0:1066"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:204" id="0:1067">
+                <KeyedProperty property="opacity" id="0:1068"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1069"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1070"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1071"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1072"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1073"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:205" id="0:1074">
+                <KeyedProperty property="x" id="0:1075"><KeyFrameDouble value="742" frame="0" interpolationType="hold" id="0:1076"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1077"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1078"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1079"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1080"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1081"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1082"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1083"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1084"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:206" id="0:1085">
+                <KeyedProperty property="x" id="0:1086"><KeyFrameDouble value="742" frame="0" interpolationType="hold" id="0:1087"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1088"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1089"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1090"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1091"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1092"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1093"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1094"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1095"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:207" id="0:1096">
+                <KeyedProperty property="opacity" id="0:1097"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1098"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1099"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1100"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1101"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1102"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:208" id="0:1103">
+                <KeyedProperty property="opacity" id="0:1104"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1105"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1106"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1107"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1108"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1109"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:209" id="0:1110">
+                <KeyedProperty property="opacity" id="0:1111"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1112"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1113"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1114"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1115"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1116"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:210" id="0:1117">
+                <KeyedProperty property="opacity" id="0:1118"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1119"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1120"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1121"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1122"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1123"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:201" id="0:1124">
+                <KeyedProperty property="colorValue" id="0:1125"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:1126"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:202" id="0:1127">
+                <KeyedProperty property="colorValue" id="0:1128"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:1129"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:211" id="0:1130">
+                <KeyedProperty property="opacity" id="0:1131"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1132"/></KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="60" name="S1_SendFail" id="0:122">
+            <KeyedObject objectId="0:200" id="0:1133">
+                <KeyedProperty property="x" id="0:1134">
+                    <KeyFrameDouble value="315" frame="0" interpolationType="linear" id="0:1135"/>
+                    <KeyFrameDouble value="315" frame="22" interpolationType="linear" id="0:1136"/>
+                    <KeyFrameDouble value="319" frame="24" interpolationType="linear" id="0:1137"/>
+                    <KeyFrameDouble value="312" frame="28" interpolationType="linear" id="0:1138"/>
+                    <KeyFrameDouble value="317" frame="31" interpolationType="linear" id="0:1139"/>
+                    <KeyFrameDouble value="315" frame="35" interpolationType="linear" id="0:1140"/>
+                    <KeyFrameDouble value="315" frame="60" interpolationType="hold" id="0:1141"/>
+                </KeyedProperty>
+                <KeyedProperty property="y" id="0:1142"><KeyFrameDouble value="310" frame="0" interpolationType="hold" id="0:1143"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1144"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1145"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:203" id="0:1146">
+                <KeyedProperty property="colorValue" id="0:1147"><KeyFrameColor value="FFF59E0B" frame="0" interpolationType="hold" id="0:1148"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:204" id="0:1149">
+                <KeyedProperty property="opacity" id="0:1150"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1151"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1152"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1153"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1154"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1155"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:205" id="0:1156">
+                <KeyedProperty property="x" id="0:1157">
+                    <KeyFrameDouble value="742" frame="0" interpolationType="linear" id="0:1158"/>
+                    <KeyFrameDouble value="732" frame="4" interpolationType="linear" id="0:1159"/>
+                    <KeyFrameDouble value="600" frame="13" interpolationType="linear" id="0:1160"/>
+                    <KeyFrameDouble value="520" frame="20" interpolationType="linear" id="0:1161"/>
+                    <KeyFrameDouble value="385" frame="25" interpolationType="linear" id="0:1162"/>
+                    <KeyFrameDouble value="377" frame="27" interpolationType="linear" id="0:1163"/>
+                    <KeyFrameDouble value="385" frame="31" interpolationType="linear" id="0:1164"/>
+                    <KeyFrameDouble value="398" frame="37" interpolationType="linear" id="0:1165"/>
+                    <KeyFrameDouble value="400" frame="43" interpolationType="linear" id="0:1166"/>
+                    <KeyFrameDouble value="742" frame="60" interpolationType="hold" id="0:1167"/>
+                </KeyedProperty>
+                <KeyedProperty property="y" id="0:1168"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1169"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1170">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1171"/>
+                    <KeyFrameDouble value="1" frame="4" interpolationType="linear" id="0:1172"/>
+                    <KeyFrameDouble value="1" frame="26" interpolationType="linear" id="0:1173"/>
+                    <KeyFrameDouble value="0.8" frame="33" interpolationType="linear" id="0:1174"/>
+                    <KeyFrameDouble value="0" frame="43" interpolationType="hold" id="0:1175"/>
+                    <KeyFrameDouble value="0" frame="60" interpolationType="hold" id="0:1176"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1177">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1178"/>
+                    <KeyFrameDouble value="1" frame="5" interpolationType="linear" id="0:1179"/>
+                    <KeyFrameDouble value="1" frame="60" interpolationType="hold" id="0:1180"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1181">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1182"/>
+                    <KeyFrameDouble value="1" frame="5" interpolationType="linear" id="0:1183"/>
+                    <KeyFrameDouble value="1" frame="60" interpolationType="hold" id="0:1184"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:206" id="0:1185">
+                <KeyedProperty property="x" id="0:1186"><KeyFrameDouble value="742" frame="0" interpolationType="hold" id="0:1187"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1188"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1189"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1190"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1191"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1192"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1193"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1194"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1195"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:207" id="0:1196">
+                <KeyedProperty property="opacity" id="0:1197">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:1198"/>
+                    <KeyFrameDouble value="0" frame="22" interpolationType="linear" id="0:1199"/>
+                    <KeyFrameDouble value="1" frame="25" interpolationType="linear" id="0:1200"/>
+                    <KeyFrameDouble value="1" frame="34" interpolationType="linear" id="0:1201"/>
+                    <KeyFrameDouble value="0" frame="43" interpolationType="linear" id="0:1202"/>
+                    <KeyFrameDouble value="0" frame="60" interpolationType="hold" id="0:1203"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1204">
+                    <KeyFrameDouble value="0.5" frame="0" interpolationType="linear" id="0:1205"/>
+                    <KeyFrameDouble value="0.5" frame="22" interpolationType="linear" id="0:1206"/>
+                    <KeyFrameDouble value="1.15" frame="26" interpolationType="linear" id="0:1207"/>
+                    <KeyFrameDouble value="1" frame="33" interpolationType="linear" id="0:1208"/>
+                    <KeyFrameDouble value="1" frame="60" interpolationType="hold" id="0:1209"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1210">
+                    <KeyFrameDouble value="0.5" frame="0" interpolationType="linear" id="0:1211"/>
+                    <KeyFrameDouble value="0.5" frame="22" interpolationType="linear" id="0:1212"/>
+                    <KeyFrameDouble value="1.15" frame="26" interpolationType="linear" id="0:1213"/>
+                    <KeyFrameDouble value="1" frame="33" interpolationType="linear" id="0:1214"/>
+                    <KeyFrameDouble value="1" frame="60" interpolationType="hold" id="0:1215"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:208" id="0:1216">
+                <KeyedProperty property="opacity" id="0:1217">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:1218"/>
+                    <KeyFrameDouble value="0" frame="24" interpolationType="linear" id="0:1219"/>
+                    <KeyFrameDouble value="0.9" frame="26" interpolationType="linear" id="0:1220"/>
+                    <KeyFrameDouble value="0" frame="42" interpolationType="linear" id="0:1221"/>
+                    <KeyFrameDouble value="0" frame="60" interpolationType="hold" id="0:1222"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1223">
+                    <KeyFrameDouble value="0.4" frame="0" interpolationType="linear" id="0:1224"/>
+                    <KeyFrameDouble value="0.4" frame="24" interpolationType="linear" id="0:1225"/>
+                    <KeyFrameDouble value="1.5" frame="42" interpolationType="linear" id="0:1226"/>
+                    <KeyFrameDouble value="1.5" frame="60" interpolationType="hold" id="0:1227"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1228">
+                    <KeyFrameDouble value="0.4" frame="0" interpolationType="linear" id="0:1229"/>
+                    <KeyFrameDouble value="0.4" frame="24" interpolationType="linear" id="0:1230"/>
+                    <KeyFrameDouble value="1.5" frame="42" interpolationType="linear" id="0:1231"/>
+                    <KeyFrameDouble value="1.5" frame="60" interpolationType="hold" id="0:1232"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:209" id="0:1233">
+                <KeyedProperty property="opacity" id="0:1234"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1235"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1236"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1237"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1238"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1239"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:210" id="0:1240">
+                <KeyedProperty property="opacity" id="0:1241"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1242"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1243"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1244"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1245"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1246"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:201" id="0:1247">
+                <KeyedProperty property="colorValue" id="0:1248"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:1249"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:202" id="0:1250">
+                <KeyedProperty property="colorValue" id="0:1251"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:1252"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:211" id="0:1253">
+                <KeyedProperty property="opacity" id="0:1254"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1255"/></KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="72" name="S1_SendOK" id="0:123">
+            <KeyedObject objectId="0:200" id="0:1256">
+                <KeyedProperty property="x" id="0:1257"><KeyFrameDouble value="315" frame="0" interpolationType="hold" id="0:1258"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1259"><KeyFrameDouble value="520" frame="0" interpolationType="hold" id="0:1260"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1261"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1262"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:203" id="0:1263">
+                <KeyedProperty property="colorValue" id="0:1264"><KeyFrameColor value="FF22C55E" frame="0" interpolationType="hold" id="0:1265"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:204" id="0:1266">
+                <KeyedProperty property="opacity" id="0:1267"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:1268"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1269">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1270"/>
+                    <KeyFrameDouble value="1" frame="32" interpolationType="linear" id="0:1271"/>
+                    <KeyFrameDouble value="1.28" frame="36" interpolationType="linear" id="0:1272"/>
+                    <KeyFrameDouble value="1" frame="45" interpolationType="linear" id="0:1273"/>
+                    <KeyFrameDouble value="1" frame="72" interpolationType="hold" id="0:1274"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1275">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1276"/>
+                    <KeyFrameDouble value="1" frame="32" interpolationType="linear" id="0:1277"/>
+                    <KeyFrameDouble value="1.28" frame="36" interpolationType="linear" id="0:1278"/>
+                    <KeyFrameDouble value="1" frame="45" interpolationType="linear" id="0:1279"/>
+                    <KeyFrameDouble value="1" frame="72" interpolationType="hold" id="0:1280"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:205" id="0:1281">
+                <KeyedProperty property="x" id="0:1282"><KeyFrameDouble value="742" frame="0" interpolationType="hold" id="0:1283"/></KeyedProperty>
+                <KeyedProperty property="y" id="0:1284"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1285"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1286"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1287"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1288"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1289"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1290"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:1291"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:206" id="0:1292">
+                <KeyedProperty property="x" id="0:1293">
+                    <KeyFrameDouble value="742" frame="0" interpolationType="linear" id="0:1294"/>
+                    <KeyFrameDouble value="728" frame="6" interpolationType="linear" id="0:1295"/>
+                    <KeyFrameDouble value="650" frame="16" interpolationType="linear" id="0:1296"/>
+                    <KeyFrameDouble value="520" frame="25" interpolationType="linear" id="0:1297"/>
+                    <KeyFrameDouble value="462" frame="33" interpolationType="linear" id="0:1298"/>
+                    <KeyFrameDouble value="430" frame="37" interpolationType="linear" id="0:1299"/>
+                    <KeyFrameDouble value="340" frame="46" interpolationType="linear" id="0:1300"/>
+                    <KeyFrameDouble value="240" frame="52" interpolationType="linear" id="0:1301"/>
+                    <KeyFrameDouble value="187" frame="56" interpolationType="linear" id="0:1302"/>
+                    <KeyFrameDouble value="742" frame="72" interpolationType="hold" id="0:1303"/>
+                </KeyedProperty>
+                <KeyedProperty property="y" id="0:1304"><KeyFrameDouble value="330" frame="0" interpolationType="hold" id="0:1305"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:1306">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1307"/>
+                    <KeyFrameDouble value="1" frame="5" interpolationType="linear" id="0:1308"/>
+                    <KeyFrameDouble value="1" frame="56" interpolationType="linear" id="0:1309"/>
+                    <KeyFrameDouble value="0" frame="62" interpolationType="linear" id="0:1310"/>
+                    <KeyFrameDouble value="0" frame="72" interpolationType="hold" id="0:1311"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1312">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1313"/>
+                    <KeyFrameDouble value="1" frame="5" interpolationType="linear" id="0:1314"/>
+                    <KeyFrameDouble value="1" frame="72" interpolationType="hold" id="0:1315"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1316">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1317"/>
+                    <KeyFrameDouble value="1" frame="5" interpolationType="linear" id="0:1318"/>
+                    <KeyFrameDouble value="1" frame="72" interpolationType="hold" id="0:1319"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:207" id="0:1320">
+                <KeyedProperty property="opacity" id="0:1321"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1322"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1323"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1324"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1325"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1326"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:208" id="0:1327">
+                <KeyedProperty property="opacity" id="0:1328"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:1329"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1330"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1331"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1332"><KeyFrameDouble value="0.5" frame="0" interpolationType="hold" id="0:1333"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:209" id="0:1334">
+                <KeyedProperty property="opacity" id="0:1335">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:1336"/>
+                    <KeyFrameDouble value="0" frame="50" interpolationType="linear" id="0:1337"/>
+                    <KeyFrameDouble value="0.8" frame="54" interpolationType="linear" id="0:1338"/>
+                    <KeyFrameDouble value="0.55" frame="60" interpolationType="linear" id="0:1339"/>
+                    <KeyFrameDouble value="0" frame="68" interpolationType="linear" id="0:1340"/>
+                    <KeyFrameDouble value="0" frame="72" interpolationType="hold" id="0:1341"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1342">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1343"/>
+                    <KeyFrameDouble value="1" frame="50" interpolationType="linear" id="0:1344"/>
+                    <KeyFrameDouble value="1.25" frame="68" interpolationType="linear" id="0:1345"/>
+                    <KeyFrameDouble value="1.25" frame="72" interpolationType="hold" id="0:1346"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1347">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1348"/>
+                    <KeyFrameDouble value="1" frame="50" interpolationType="linear" id="0:1349"/>
+                    <KeyFrameDouble value="1.25" frame="68" interpolationType="linear" id="0:1350"/>
+                    <KeyFrameDouble value="1.25" frame="72" interpolationType="hold" id="0:1351"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:210" id="0:1352">
+                <KeyedProperty property="opacity" id="0:1353">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:1354"/>
+                    <KeyFrameDouble value="0" frame="50" interpolationType="linear" id="0:1355"/>
+                    <KeyFrameDouble value="0.8" frame="54" interpolationType="linear" id="0:1356"/>
+                    <KeyFrameDouble value="0.55" frame="60" interpolationType="linear" id="0:1357"/>
+                    <KeyFrameDouble value="0" frame="68" interpolationType="linear" id="0:1358"/>
+                    <KeyFrameDouble value="0" frame="72" interpolationType="hold" id="0:1359"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:1360">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1361"/>
+                    <KeyFrameDouble value="1" frame="50" interpolationType="linear" id="0:1362"/>
+                    <KeyFrameDouble value="1.25" frame="68" interpolationType="linear" id="0:1363"/>
+                    <KeyFrameDouble value="1.25" frame="72" interpolationType="hold" id="0:1364"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:1365">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:1366"/>
+                    <KeyFrameDouble value="1" frame="50" interpolationType="linear" id="0:1367"/>
+                    <KeyFrameDouble value="1.25" frame="68" interpolationType="linear" id="0:1368"/>
+                    <KeyFrameDouble value="1.25" frame="72" interpolationType="hold" id="0:1369"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:201" id="0:1370">
+                <KeyedProperty property="colorValue" id="0:1371">
+                    <KeyFrameColor value="FF94A3B8" frame="0" interpolationType="linear" id="0:1372"/>
+                    <KeyFrameColor value="FF94A3B8" frame="49" interpolationType="linear" id="0:1373"/>
+                    <KeyFrameColor value="FF22C55E" frame="53" interpolationType="linear" id="0:1374"/>
+                    <KeyFrameColor value="FF22C55E" frame="58" interpolationType="linear" id="0:1375"/>
+                    <KeyFrameColor value="FF94A3B8" frame="66" interpolationType="linear" id="0:1376"/>
+                    <KeyFrameColor value="FF94A3B8" frame="72" interpolationType="hold" id="0:1377"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:202" id="0:1378">
+                <KeyedProperty property="colorValue" id="0:1379">
+                    <KeyFrameColor value="FF94A3B8" frame="0" interpolationType="linear" id="0:1380"/>
+                    <KeyFrameColor value="FF94A3B8" frame="49" interpolationType="linear" id="0:1381"/>
+                    <KeyFrameColor value="FF22C55E" frame="53" interpolationType="linear" id="0:1382"/>
+                    <KeyFrameColor value="FF22C55E" frame="58" interpolationType="linear" id="0:1383"/>
+                    <KeyFrameColor value="FF94A3B8" frame="66" interpolationType="linear" id="0:1384"/>
+                    <KeyFrameColor value="FF94A3B8" frame="72" interpolationType="hold" id="0:1385"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:211" id="0:1386">
+                <KeyedProperty property="opacity" id="0:1387">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:1388"/>
+                    <KeyFrameDouble value="0" frame="50" interpolationType="linear" id="0:1389"/>
+                    <KeyFrameDouble value="0.9" frame="54" interpolationType="linear" id="0:1390"/>
+                    <KeyFrameDouble value="0.7" frame="60" interpolationType="linear" id="0:1391"/>
+                    <KeyFrameDouble value="0" frame="69" interpolationType="linear" id="0:1392"/>
+                    <KeyFrameDouble value="0" frame="72" interpolationType="hold" id="0:1393"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+
+    <Artboard defaultStateMachineId="0:2100" styleId="0:2005" width="960" height="540" x="1000" y="0" name="Screen2_Unicast" id="0:2001">
+        <LayoutComponentStyle name="Screen2 Style" id="0:2005"/>
+
+        <Fill name="Background" id="0:2414">
+            <SolidColor colorValue="FF0F172A" name="Color" id="0:2415"/>
+        </Fill>
+
+        <!-- ============================== HUD / ZONE LABELS ============================== -->
+
+        <Text x="32" y="32" originX="0" originY="0" name="ScreenIndex" id="0:2416">
+            <TextStylePaint fontSize="12" fontAssetId="0:300" letterSpacing="2" name="Index Style" id="0:2400">
+                <Fill name="Fill" id="0:2417"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2418"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2400" text="02" name="Run" id="0:2419"/>
+        </Text>
+
+        <Text x="32" y="52" originX="0" originY="0" name="ScreenTitle" id="0:2420">
+            <TextStylePaint fontSize="24" fontAssetId="0:301" letterSpacing="3" name="Title Style" id="0:2401">
+                <Fill name="Fill" id="0:2421"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2422"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2401" text="UNICAST" name="Run" id="0:2423"/>
+        </Text>
+
+        <Shape x="32" y="94" name="TitleRule" id="0:2424">
+            <Rectangle width="44" height="3" cornerRadiusTL="1.5" originX="0" name="Path" id="0:2425"/>
+            <Fill name="Fill" id="0:2426"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2427"/></Fill>
+        </Shape>
+
+        <Text x="52" y="154" originX="0" originY="0" name="Zone1Label" id="0:2428">
+            <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="2" name="Zone Cyan Style" id="0:2402">
+                <Fill name="Fill" id="0:2429"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2430"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2402" text="LAN LOCAL" name="Run" id="0:2431"/>
+        </Text>
+
+        <Text x="416" y="152" originX="0" originY="0" name="Zone2LabelA" id="0:2432">
+            <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="2" name="Zone Purple Style" id="0:2403">
+                <Fill name="Fill" id="0:2433"><SolidColor colorValue="FFA855F7" name="Color" id="0:2434"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2403" text="STUDIO" name="Run" id="0:2435"/>
+        </Text>
+
+        <Text x="416" y="168" originX="0" originY="0" name="Zone2LabelB" id="0:2436">
+            <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="2" name="Zone Purple Style B" id="0:2408">
+                <Fill name="Fill" id="0:2437"><SolidColor colorValue="FFA855F7" name="Color" id="0:2438"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2408" text="PIXELFORGE" name="Run" id="0:2439"/>
+        </Text>
+
+        <Text x="720" y="154" originX="0" originY="0" name="Zone3Label" id="0:2440">
+            <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="2" name="Zone Emerald Style" id="0:2404">
+                <Fill name="Fill" id="0:2441"><SolidColor colorValue="FF22C55E" name="Color" id="0:2442"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2404" text="INTERNET" name="Run" id="0:2443"/>
+        </Text>
+
+        <Text x="80" y="382" originX="0.5" originY="0.5" name="PC1Name" id="0:2444">
+            <TextStylePaint fontSize="16" fontAssetId="0:301" letterSpacing="1" name="Device Name Style" id="0:2405">
+                <Fill name="Fill" id="0:2445"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2446"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2405" text="PC-J1" name="Run" id="0:2447"/>
+        </Text>
+
+        <Text x="172" y="382" originX="0.5" originY="0.5" name="SWName" id="0:2448">
+            <TextStylePaint fontSize="16" fontAssetId="0:301" letterSpacing="1" name="SW Name Style" id="0:2409">
+                <Fill name="Fill" id="0:2449"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2450"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2409" text="SW-JOUEURS" name="Run" id="0:2451"/>
+        </Text>
+
+        <Text x="268" y="382" originX="0.5" originY="0.5" name="PC2Name" id="0:2452">
+            <TextStylePaint fontSize="16" fontAssetId="0:301" letterSpacing="1" name="PC2 Name Style" id="0:2410">
+                <Fill name="Fill" id="0:2453"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2454"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2410" text="PC-J2" name="Run" id="0:2455"/>
+        </Text>
+
+        <Text x="508" y="382" originX="0.5" originY="0.5" name="ServerName" id="0:2456">
+            <TextStylePaint fontSize="16" fontAssetId="0:301" letterSpacing="1" name="SRV Name Style" id="0:2411">
+                <Fill name="Fill" id="0:2457"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2458"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2411" text="SRV-JEU" name="Run" id="0:2459"/>
+        </Text>
+
+        <Text x="814" y="400" originX="0.5" originY="0.5" name="RemoteName" id="0:2460">
+            <TextStylePaint fontSize="16" fontAssetId="0:301" letterSpacing="1" name="Remote Name Style" id="0:2412">
+                <Fill name="Fill" id="0:2461"><SolidColor colorValue="FF22C55E" name="Color" id="0:2462"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:2412" text="REMOTE" name="Run" id="0:2463"/>
+        </Text>
+
+        <Node x="322" y="410" opacity="0" name="LocalOnly" id="0:2316">
+            <Text x="0" y="0" originX="0.5" originY="0.5" name="LocalOnlyText" id="0:2464">
+                <TextStylePaint fontSize="10" fontAssetId="0:301" letterSpacing="1" name="Pulse Style" id="0:2407">
+                    <Fill name="Fill" id="0:2465"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2466"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:2407" text="LOCAL ONLY" name="Run" id="0:2467"/>
+            </Text>
+        </Node>
+
+        <!-- ============================== PACKETS ============================== -->
+
+        <Node x="131" y="316" opacity="0" name="Packet_Ready" id="0:2310">
+            <Shape x="0" y="0" name="Hotspot" id="0:2468">
+                <Ellipse width="6" height="6" name="Path" id="0:2469"/>
+                <Fill name="Fill" id="0:2470"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2471"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Core" id="0:2472">
+                <Ellipse width="16" height="16" name="Path" id="0:2473"/>
+                <Fill name="Fill" id="0:2474"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2475"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Orbit" id="0:2476">
+                <Ellipse width="28" height="28" name="Path" id="0:2477"/>
+                <Stroke thickness="3" name="Stroke" id="0:2478"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2479"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Halo" id="0:2480">
+                <Ellipse width="46" height="46" name="Path" id="0:2481"/>
+                <Fill name="Fill" id="0:2482"><SolidColor colorValue="1FF8FAFC" name="Color" id="0:2483"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="131" y="316" opacity="0" name="Packet_Cyan" id="0:2311">
+            <Shape x="0" y="0" name="Hotspot" id="0:2484">
+                <Ellipse width="6" height="6" name="Path" id="0:2485"/>
+                <Fill name="Fill" id="0:2486"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2487"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Core" id="0:2488">
+                <Ellipse width="16" height="16" name="Path" id="0:2489"/>
+                <Fill name="Fill" id="0:2490"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2491"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Orbit" id="0:2492">
+                <Ellipse width="28" height="28" name="Path" id="0:2493"/>
+                <Stroke thickness="3" name="Stroke" id="0:2494"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2495"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Halo" id="0:2496">
+                <Ellipse width="46" height="46" name="Path" id="0:2497"/>
+                <Fill name="Fill" id="0:2498"><SolidColor colorValue="3338BDF8" name="Color" id="0:2499"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="131" y="316" opacity="0" name="Packet_Purple" id="0:2312">
+            <Shape x="0" y="0" name="Hotspot" id="0:2500">
+                <Ellipse width="6" height="6" name="Path" id="0:2501"/>
+                <Fill name="Fill" id="0:2502"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2503"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Core" id="0:2504">
+                <Ellipse width="16" height="16" name="Path" id="0:2505"/>
+                <Fill name="Fill" id="0:2506"><SolidColor colorValue="FFA855F7" name="Color" id="0:2507"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Orbit" id="0:2508">
+                <Ellipse width="28" height="28" name="Path" id="0:2509"/>
+                <Stroke thickness="3" name="Stroke" id="0:2510"><SolidColor colorValue="FFA855F7" name="Color" id="0:2511"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Halo" id="0:2512">
+                <Ellipse width="46" height="46" name="Path" id="0:2513"/>
+                <Fill name="Fill" id="0:2514"><SolidColor colorValue="33A855F7" name="Color" id="0:2515"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="131" y="316" opacity="0" name="Packet_Emerald" id="0:2313">
+            <Shape x="0" y="0" name="Hotspot" id="0:2516">
+                <Ellipse width="6" height="6" name="Path" id="0:2517"/>
+                <Fill name="Fill" id="0:2518"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2519"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Core" id="0:2520">
+                <Ellipse width="16" height="16" name="Path" id="0:2521"/>
+                <Fill name="Fill" id="0:2522"><SolidColor colorValue="FF22C55E" name="Color" id="0:2523"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Orbit" id="0:2524">
+                <Ellipse width="28" height="28" name="Path" id="0:2525"/>
+                <Stroke thickness="3" name="Stroke" id="0:2526"><SolidColor colorValue="FF22C55E" name="Color" id="0:2527"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Halo" id="0:2528">
+                <Ellipse width="46" height="46" name="Path" id="0:2529"/>
+                <Fill name="Fill" id="0:2530"><SolidColor colorValue="3322C55E" name="Color" id="0:2531"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== BOUNDARY EFFECTS ============================== -->
+
+        <Node x="322" y="316" opacity="0" name="CyanShield" id="0:2314">
+            <Shape x="0" y="0" name="Barrier" id="0:2532">
+                <Rectangle width="10" height="104" cornerRadiusTL="5" name="Path" id="0:2533"/>
+                <Fill name="Fill" id="0:2534"><SolidColor colorValue="6638BDF8" name="Color" id="0:2535"/></Fill>
+                <Stroke thickness="3" name="Stroke" id="0:2536"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2537"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Glow" id="0:2538">
+                <Ellipse width="44" height="128" name="Path" id="0:2539"/>
+                <Fill name="Fill" id="0:2540"><SolidColor colorValue="2638BDF8" name="Color" id="0:2541"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="628" y="316" opacity="0" name="PurpleBarrier" id="0:2315">
+            <Shape x="0" y="0" name="Barrier" id="0:2542">
+                <Rectangle width="10" height="104" cornerRadiusTL="5" name="Path" id="0:2543"/>
+                <Fill name="Fill" id="0:2544"><SolidColor colorValue="66A855F7" name="Color" id="0:2545"/></Fill>
+                <Stroke thickness="3" name="Stroke" id="0:2546"><SolidColor colorValue="FFA855F7" name="Color" id="0:2547"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Glow" id="0:2548">
+                <Ellipse width="44" height="128" name="Path" id="0:2549"/>
+                <Fill name="Fill" id="0:2550"><SolidColor colorValue="26A855F7" name="Color" id="0:2551"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="814" y="316" opacity="0" name="GUA_Ring" id="0:2317">
+            <Shape x="0" y="0" name="RingIn" id="0:2552">
+                <Ellipse width="100" height="100" name="Path" id="0:2553"/>
+                <Stroke thickness="3" name="Stroke" id="0:2554"><SolidColor colorValue="FF22C55E" name="Color" id="0:2555"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="RingOut" id="0:2556">
+                <Ellipse width="138" height="138" name="Path" id="0:2557"/>
+                <Stroke thickness="3" name="Stroke" id="0:2558"><SolidColor colorValue="8022C55E" name="Color" id="0:2559"/></Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== LAN DEVICES ============================== -->
+
+        <Node x="80" y="316" name="PC-J1" id="0:2560">
+            <Shape x="38" y="-46" name="CrownGlyph" id="0:2561">
+                <PointsPath isClosed="true" isClockwise="true" name="Path" id="0:2562">
+                    <StraightVertex x="-9" y="5" radius="1.5" id="0:2563"/>
+                    <StraightVertex x="-9" y="-5" radius="1.5" id="0:2564"/>
+                    <StraightVertex x="-4" y="-1" radius="1.5" id="0:2565"/>
+                    <StraightVertex x="0" y="-7" radius="1.5" id="0:2566"/>
+                    <StraightVertex x="4" y="-1" radius="1.5" id="0:2567"/>
+                    <StraightVertex x="9" y="-5" radius="1.5" id="0:2568"/>
+                    <StraightVertex x="9" y="5" radius="1.5" id="0:2569"/>
+                </PointsPath>
+                <Fill name="Fill" id="0:2570"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2571"/></Fill>
+            </Shape>
+            <Shape x="38" y="-46" name="CrownBadge" id="0:2572">
+                <Rectangle width="30" height="30" cornerRadiusTL="8" name="Path" id="0:2573"/>
+                <Fill name="Fill" id="0:2574"><SolidColor colorValue="FF1E293B" name="Color" id="0:2575"/></Fill>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:2576"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2577"/></Stroke>
+            </Shape>
+            <Shape x="10" y="-6" rotation="0.55" name="GlassGleam" id="0:2578">
+                <Rectangle width="3" height="26" cornerRadiusTL="1.5" name="Path" id="0:2579"/>
+                <Fill name="Fill" id="0:2580"><SolidColor colorValue="B3F8FAFC" name="Color" id="0:2581"/></Fill>
+            </Shape>
+            <Shape x="14" y="4" name="GlassPanel" id="0:2582">
+                <Rectangle width="28" height="48" cornerRadiusTL="6" name="Path" id="0:2583"/>
+                <Fill name="Fill" id="0:2584"><SolidColor colorValue="FF0F172A" name="Color" id="0:2585"/></Fill>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:2586"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2587"/></Stroke>
+            </Shape>
+            <Node x="-20" y="-16" name="FanTop" id="0:2588">
+                <Shape x="0" y="0" name="FanRim" id="0:2589">
+                    <Ellipse width="22" height="22" name="Path" id="0:2590"/>
+                    <Stroke thickness="3" name="Stroke" id="0:2591"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2592"/></Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:2593">
+                    <Ellipse width="5" height="5" name="Path" id="0:2594"/>
+                    <Fill name="Fill" id="0:2595"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2596"/></Fill>
+                </Shape>
+            </Node>
+            <Node x="-20" y="14" name="FanBottom" id="0:2597">
+                <Shape x="0" y="0" name="FanRim" id="0:2598">
+                    <Ellipse width="22" height="22" name="Path" id="0:2599"/>
+                    <Stroke thickness="3" name="Stroke" id="0:2600"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2601"/></Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:2602">
+                    <Ellipse width="5" height="5" name="Path" id="0:2603"/>
+                    <Fill name="Fill" id="0:2604"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2605"/></Fill>
+                </Shape>
+            </Node>
+            <Shape x="2" y="-36" name="VentTop" id="0:2606">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:2607"/>
+                <Fill name="Fill" id="0:2608"><SolidColor colorValue="FF334155" name="Color" id="0:2609"/></Fill>
+            </Shape>
+            <Shape x="2" y="-31" name="VentMid" id="0:2610">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:2611"/>
+                <Fill name="Fill" id="0:2612"><SolidColor colorValue="FF334155" name="Color" id="0:2613"/></Fill>
+            </Shape>
+            <Shape x="2" y="-26" name="VentLow" id="0:2614">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:2615"/>
+                <Fill name="Fill" id="0:2616"><SolidColor colorValue="FF334155" name="Color" id="0:2617"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Case" id="0:2618">
+                <Rectangle width="84" height="84" cornerRadiusTL="16" name="Path" id="0:2619"/>
+                <Fill name="Fill" id="0:2620"><SolidColor colorValue="FF1E293B" name="Color" id="0:2621"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:2622"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2623"/></Stroke>
+            </Shape>
+            <Shape x="-22" y="45" name="FootLeft" id="0:2624">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:2625"/>
+                <Fill name="Fill" id="0:2626"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2627"/></Fill>
+            </Shape>
+            <Shape x="22" y="45" name="FootRight" id="0:2628">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:2629"/>
+                <Fill name="Fill" id="0:2630"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2631"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="268" y="316" name="PC-J2" id="0:2632">
+            <Shape x="10" y="-6" rotation="0.55" name="GlassGleam" id="0:2633">
+                <Rectangle width="3" height="26" cornerRadiusTL="1.5" name="Path" id="0:2634"/>
+                <Fill name="Fill" id="0:2635"><SolidColor colorValue="B3F8FAFC" name="Color" id="0:2636"/></Fill>
+            </Shape>
+            <Shape x="14" y="4" name="GlassPanel" id="0:2637">
+                <Rectangle width="28" height="48" cornerRadiusTL="6" name="Path" id="0:2638"/>
+                <Fill name="Fill" id="0:2639"><SolidColor colorValue="FF0F172A" name="Color" id="0:2640"/></Fill>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:2641"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2642"/></Stroke>
+            </Shape>
+            <Node x="-20" y="-16" name="FanTop" id="0:2643">
+                <Shape x="0" y="0" name="FanRim" id="0:2644">
+                    <Ellipse width="22" height="22" name="Path" id="0:2645"/>
+                    <Stroke thickness="3" name="Stroke" id="0:2646"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2647"/></Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:2648">
+                    <Ellipse width="5" height="5" name="Path" id="0:2649"/>
+                    <Fill name="Fill" id="0:2650"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2651"/></Fill>
+                </Shape>
+            </Node>
+            <Node x="-20" y="14" name="FanBottom" id="0:2652">
+                <Shape x="0" y="0" name="FanRim" id="0:2653">
+                    <Ellipse width="22" height="22" name="Path" id="0:2654"/>
+                    <Stroke thickness="3" name="Stroke" id="0:2655"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2656"/></Stroke>
+                </Shape>
+                <Shape x="0" y="0" name="FanHub" id="0:2657">
+                    <Ellipse width="5" height="5" name="Path" id="0:2658"/>
+                    <Fill name="Fill" id="0:2659"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2660"/></Fill>
+                </Shape>
+            </Node>
+            <Shape x="2" y="-36" name="VentTop" id="0:2661">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:2662"/>
+                <Fill name="Fill" id="0:2663"><SolidColor colorValue="FF334155" name="Color" id="0:2664"/></Fill>
+            </Shape>
+            <Shape x="2" y="-31" name="VentMid" id="0:2665">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:2666"/>
+                <Fill name="Fill" id="0:2667"><SolidColor colorValue="FF334155" name="Color" id="0:2668"/></Fill>
+            </Shape>
+            <Shape x="2" y="-26" name="VentLow" id="0:2669">
+                <Rectangle width="24" height="3" cornerRadiusTL="1.5" name="Path" id="0:2670"/>
+                <Fill name="Fill" id="0:2671"><SolidColor colorValue="FF334155" name="Color" id="0:2672"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Case" id="0:2673">
+                <Rectangle width="84" height="84" cornerRadiusTL="16" name="Path" id="0:2674"/>
+                <Fill name="Fill" id="0:2675"><SolidColor colorValue="FF1E293B" name="Color" id="0:2676"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:2677"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2678"/></Stroke>
+            </Shape>
+            <Shape x="-22" y="45" name="FootLeft" id="0:2679">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:2680"/>
+                <Fill name="Fill" id="0:2681"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2682"/></Fill>
+            </Shape>
+            <Shape x="22" y="45" name="FootRight" id="0:2683">
+                <Rectangle width="12" height="5" cornerRadiusTL="2.5" name="Path" id="0:2684"/>
+                <Fill name="Fill" id="0:2685"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2686"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node x="172" y="316" name="SW-JOUEURS" id="0:2687">
+            <Shape x="-18" y="-10" name="LEDLeft" id="0:2688">
+                <Ellipse width="4" height="4" name="Path" id="0:2689"/>
+                <Fill name="Fill" id="0:2690"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2691"/></Fill>
+            </Shape>
+            <Shape x="18" y="-10" name="LEDRight" id="0:2692">
+                <Ellipse width="4" height="4" name="Path" id="0:2693"/>
+                <Fill name="Fill" id="0:2694"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2695"/></Fill>
+            </Shape>
+            <Shape x="-18" y="5" name="Port1" id="0:2696">
+                <Ellipse width="4" height="4" name="Path" id="0:2697"/>
+                <Fill name="Fill" id="0:2698"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2699"/></Fill>
+            </Shape>
+            <Shape x="-6" y="5" name="Port2" id="0:2700">
+                <Ellipse width="4" height="4" name="Path" id="0:2701"/>
+                <Fill name="Fill" id="0:2702"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2703"/></Fill>
+            </Shape>
+            <Shape x="6" y="5" name="Port3" id="0:2704">
+                <Ellipse width="4" height="4" name="Path" id="0:2705"/>
+                <Fill name="Fill" id="0:2706"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2707"/></Fill>
+            </Shape>
+            <Shape x="18" y="5" name="Port4" id="0:2708">
+                <Ellipse width="4" height="4" name="Path" id="0:2709"/>
+                <Fill name="Fill" id="0:2710"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2711"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Body" id="0:2712">
+                <Rectangle width="64" height="34" cornerRadiusTL="8" name="Path" id="0:2713"/>
+                <Fill name="Fill" id="0:2714"><SolidColor colorValue="FF1E293B" name="Color" id="0:2715"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:2716"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2717"/></Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== STUDIO SERVER ============================== -->
+
+        <Node x="508" y="316" name="SRV-JEU" id="0:2718">
+            <Shape x="-24" y="-22" name="LED1" id="0:2719">
+                <Ellipse width="4" height="4" name="Path" id="0:2720"/>
+                <Fill name="Fill" id="0:2721"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2722"/></Fill>
+            </Shape>
+            <Shape x="-24" y="0" name="LED2" id="0:2723">
+                <Ellipse width="4" height="4" name="Path" id="0:2724"/>
+                <Fill name="Fill" id="0:2725"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2726"/></Fill>
+            </Shape>
+            <Shape x="-24" y="22" name="LED3" id="0:2727">
+                <Ellipse width="4" height="4" name="Path" id="0:2728"/>
+                <Fill name="Fill" id="0:2729"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2730"/></Fill>
+            </Shape>
+            <Shape x="4" y="-22" name="Bay1" id="0:2731">
+                <Rectangle width="36" height="14" cornerRadiusTL="4" name="Path" id="0:2732"/>
+                <Fill name="Fill" id="0:2733"><SolidColor colorValue="FF0F172A" name="Color" id="0:2734"/></Fill>
+                <Stroke thickness="3" name="Frame" id="0:2735"><SolidColor colorValue="FF334155" name="Color" id="0:2736"/></Stroke>
+            </Shape>
+            <Shape x="4" y="0" name="Bay2" id="0:2737">
+                <Rectangle width="36" height="14" cornerRadiusTL="4" name="Path" id="0:2738"/>
+                <Fill name="Fill" id="0:2739"><SolidColor colorValue="FF0F172A" name="Color" id="0:2740"/></Fill>
+                <Stroke thickness="3" name="Frame" id="0:2741"><SolidColor colorValue="FF334155" name="Color" id="0:2742"/></Stroke>
+            </Shape>
+            <Shape x="4" y="22" name="Bay3" id="0:2743">
+                <Rectangle width="36" height="14" cornerRadiusTL="4" name="Path" id="0:2744"/>
+                <Fill name="Fill" id="0:2745"><SolidColor colorValue="FF0F172A" name="Color" id="0:2746"/></Fill>
+                <Stroke thickness="3" name="Frame" id="0:2747"><SolidColor colorValue="FF334155" name="Color" id="0:2748"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Body" id="0:2749">
+                <Rectangle width="64" height="84" cornerRadiusTL="10" name="Path" id="0:2750"/>
+                <Fill name="Fill" id="0:2751"><SolidColor colorValue="FF1E293B" name="Color" id="0:2752"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:2753"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2319"/></Stroke>
+            </Shape>
+        </Node>
+
+        <Node x="508" y="316" opacity="0" name="SRV_Glow" id="0:2318">
+            <Shape x="0" y="0" name="Glow" id="0:2754">
+                <Ellipse width="128" height="118" name="Path" id="0:2755"/>
+                <Fill name="Fill" id="0:2756"><SolidColor colorValue="1F22C55E" name="Color" id="0:2757"/></Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================== INTERNET PLAYER ============================== -->
+
+        <Node x="814" y="316" name="REMOTE-Globe" id="0:2758">
+            <Shape x="0" y="-6" name="PlayerHead" id="0:2759">
+                <Ellipse width="8" height="8" name="Path" id="0:2760"/>
+                <Fill name="Fill" id="0:2761"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2762"/></Fill>
+            </Shape>
+            <Shape x="0" y="4" name="PlayerBody" id="0:2763">
+                <Rectangle width="14" height="10" cornerRadiusTL="5" name="Path" id="0:2764"/>
+                <Fill name="Fill" id="0:2765"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2766"/></Fill>
+            </Shape>
+            <Shape x="0" y="-22" name="LatitudeTop" id="0:2767">
+                <Rectangle width="54" height="3" cornerRadiusTL="1.5" name="Path" id="0:2768"/>
+                <Fill name="Fill" id="0:2769"><SolidColor colorValue="5522C55E" name="Color" id="0:2770"/></Fill>
+            </Shape>
+            <Shape x="0" y="22" name="LatitudeBottom" id="0:2771">
+                <Rectangle width="54" height="3" cornerRadiusTL="1.5" name="Path" id="0:2772"/>
+                <Fill name="Fill" id="0:2773"><SolidColor colorValue="5522C55E" name="Color" id="0:2774"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Meridian" id="0:2775">
+                <Ellipse width="38" height="84" name="Path" id="0:2776"/>
+                <Stroke thickness="3" name="Stroke" id="0:2777"><SolidColor colorValue="9922C55E" name="Color" id="0:2778"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Equator" id="0:2779">
+                <Rectangle width="64" height="3" cornerRadiusTL="1.5" name="Path" id="0:2780"/>
+                <Fill name="Fill" id="0:2781"><SolidColor colorValue="9922C55E" name="Color" id="0:2782"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Globe" id="0:2783">
+                <Ellipse width="84" height="84" name="Path" id="0:2784"/>
+                <Fill name="Fill" id="0:2785"><SolidColor colorValue="FF1E293B" name="Color" id="0:2786"/></Fill>
+                <Stroke thickness="3" name="Stroke" id="0:2787"><SolidColor colorValue="FF22C55E" name="Color" id="0:2788"/></Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== BOUNDARY ICONS ============================== -->
+
+        <Node x="356" y="316" name="R1-Router" id="0:2789">
+            <Text x="0" y="-46" originX="0.5" originY="0.5" name="R1Label" id="0:2790">
+                <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="1" name="Chip Style" id="0:2406">
+                    <Fill name="Fill" id="0:2791"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2792"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:2406" text="R1" name="Run" id="0:2793"/>
+            </Text>
+            <Shape x="0" y="-46" name="R1Chip" id="0:2794">
+                <Rectangle width="36" height="20" cornerRadiusTL="6" name="Path" id="0:2795"/>
+                <Fill name="Fill" id="0:2796"><SolidColor colorValue="FF0F172A" name="Color" id="0:2797"/></Fill>
+                <Stroke thickness="3" name="Border" id="0:2798"><SolidColor colorValue="9938BDF8" name="Color" id="0:2799"/></Stroke>
+            </Shape>
+            <Shape x="-16" y="-25" rotation="-0.2" name="AntennaLeft" id="0:2800">
+                <Rectangle width="3" height="16" cornerRadiusTL="1.5" name="Path" id="0:2801"/>
+                <Fill name="Fill" id="0:2802"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2803"/></Fill>
+            </Shape>
+            <Shape x="16" y="-25" rotation="0.2" name="AntennaRight" id="0:2804">
+                <Rectangle width="3" height="16" cornerRadiusTL="1.5" name="Path" id="0:2805"/>
+                <Fill name="Fill" id="0:2806"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2807"/></Fill>
+            </Shape>
+            <Shape x="-16" y="-34" name="AntennaTipLeft" id="0:2808">
+                <Ellipse width="5" height="5" name="Path" id="0:2809"/>
+                <Fill name="Fill" id="0:2810"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2811"/></Fill>
+            </Shape>
+            <Shape x="16" y="-34" name="AntennaTipRight" id="0:2812">
+                <Ellipse width="5" height="5" name="Path" id="0:2813"/>
+                <Fill name="Fill" id="0:2814"><SolidColor colorValue="FF38BDF8" name="Color" id="0:2815"/></Fill>
+            </Shape>
+            <Shape x="-18" y="10" name="Port1" id="0:2816">
+                <Ellipse width="4" height="4" name="Path" id="0:2817"/>
+                <Fill name="Fill" id="0:2818"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2819"/></Fill>
+            </Shape>
+            <Shape x="-6" y="10" name="Port2" id="0:2820">
+                <Ellipse width="4" height="4" name="Path" id="0:2821"/>
+                <Fill name="Fill" id="0:2822"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2823"/></Fill>
+            </Shape>
+            <Shape x="6" y="10" name="Port3" id="0:2824">
+                <Ellipse width="4" height="4" name="Path" id="0:2825"/>
+                <Fill name="Fill" id="0:2826"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2827"/></Fill>
+            </Shape>
+            <Shape x="18" y="10" name="Port4" id="0:2828">
+                <Ellipse width="4" height="4" name="Path" id="0:2829"/>
+                <Fill name="Fill" id="0:2830"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2831"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Body" id="0:2832">
+                <Rectangle width="56" height="36" cornerRadiusTL="8" name="Path" id="0:2833"/>
+                <Fill name="Fill" id="0:2834"><SolidColor colorValue="FF1E293B" name="Color" id="0:2835"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:2836"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2837"/></Stroke>
+            </Shape>
+        </Node>
+
+        <Node x="660" y="316" name="ISP-Gateway" id="0:2838">
+            <Text x="0" y="-46" originX="0.5" originY="0.5" name="ISPLabel" id="0:2839">
+                <TextStylePaint fontSize="12" fontAssetId="0:301" letterSpacing="1" name="ISP Label Style" id="0:2413">
+                    <Fill name="Fill" id="0:2840"><SolidColor colorValue="FFF8FAFC" name="Color" id="0:2841"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:2413" text="ISP" name="Run" id="0:2842"/>
+            </Text>
+            <Shape x="0" y="-46" name="ISPChip" id="0:2843">
+                <Rectangle width="36" height="20" cornerRadiusTL="6" name="Path" id="0:2844"/>
+                <Fill name="Fill" id="0:2845"><SolidColor colorValue="FF0F172A" name="Color" id="0:2846"/></Fill>
+                <Stroke thickness="3" name="Border" id="0:2847"><SolidColor colorValue="9922C55E" name="Color" id="0:2848"/></Stroke>
+            </Shape>
+            <Shape x="4" y="0" name="ArrowShaft" id="0:2849">
+                <Rectangle width="18" height="3" cornerRadiusTL="1.5" name="Path" id="0:2850"/>
+                <Fill name="Fill" id="0:2851"><SolidColor colorValue="FF22C55E" name="Color" id="0:2852"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="ArrowHead" id="0:2853">
+                <PointsPath isClosed="true" isClockwise="true" name="Path" id="0:2854">
+                    <StraightVertex x="12" y="-6" radius="1" id="0:2855"/>
+                    <StraightVertex x="12" y="6" radius="1" id="0:2856"/>
+                    <StraightVertex x="20" y="0" radius="1" id="0:2857"/>
+                </PointsPath>
+                <Fill name="Fill" id="0:2858"><SolidColor colorValue="FF22C55E" name="Color" id="0:2859"/></Fill>
+            </Shape>
+            <Shape x="0" y="0" name="Portal" id="0:2860">
+                <Ellipse width="22" height="22" name="Path" id="0:2861"/>
+                <Stroke thickness="3" name="Stroke" id="0:2862"><SolidColor colorValue="FF22C55E" name="Color" id="0:2863"/></Stroke>
+            </Shape>
+            <Shape x="0" y="0" name="Body" id="0:2864">
+                <Rectangle width="56" height="56" cornerRadiusTL="10" name="Path" id="0:2865"/>
+                <Fill name="Fill" id="0:2866"><SolidColor colorValue="FF1E293B" name="Color" id="0:2867"/></Fill>
+                <Stroke thickness="3" join="round" name="Frame" id="0:2868"><SolidColor colorValue="FF94A3B8" name="Color" id="0:2869"/></Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================== LINK + ZONES + GRID ============================== -->
+
+        <Shape x="447" y="316" name="PathLink" id="0:2870">
+            <Rectangle width="734" height="3" cornerRadiusTL="1.5" name="Path" id="0:2871"/>
+            <Fill name="Fill" id="0:2872"><SolidColor colorValue="FF334155" name="Color" id="0:2873"/></Fill>
+        </Shape>
+
+        <Node name="Zone1_Border" id="0:2301">
+            <Shape x="174" y="303" name="Frame" id="0:2874">
+                <Rectangle width="284" height="342" cornerRadiusTL="14" name="Path" id="0:2875"/>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:2876"><SolidColor colorValue="9938BDF8" name="Color" id="0:2877"/></Stroke>
+            </Shape>
+        </Node>
+
+        <Node name="Zone2_Border" id="0:2303">
+            <Shape x="508" y="303" name="Frame" id="0:2878">
+                <Rectangle width="224" height="342" cornerRadiusTL="14" name="Path" id="0:2879"/>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:2880"><SolidColor colorValue="99A855F7" name="Color" id="0:2881"/></Stroke>
+            </Shape>
+        </Node>
+
+        <Node name="Zone3_Border" id="0:2305">
+            <Shape x="814" y="303" name="Frame" id="0:2882">
+                <Rectangle width="228" height="342" cornerRadiusTL="14" name="Path" id="0:2883"/>
+                <Stroke thickness="3" join="round" name="Stroke" id="0:2884"><SolidColor colorValue="9922C55E" name="Color" id="0:2885"/></Stroke>
+            </Shape>
+        </Node>
+
+        <Node name="Zone1_Fill" id="0:2300">
+            <Shape x="174" y="303" name="Panel" id="0:2886">
+                <Rectangle width="284" height="342" cornerRadiusTL="14" name="Path" id="0:2887"/>
+                <Fill name="Fill" id="0:2888"><SolidColor colorValue="2638BDF8" name="Color" id="0:2889"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node name="Zone2_Fill" id="0:2302">
+            <Shape x="508" y="303" name="Panel" id="0:2890">
+                <Rectangle width="224" height="342" cornerRadiusTL="14" name="Path" id="0:2891"/>
+                <Fill name="Fill" id="0:2892"><SolidColor colorValue="26A855F7" name="Color" id="0:2893"/></Fill>
+            </Shape>
+        </Node>
+
+        <Node name="Zone3_Fill" id="0:2304">
+            <Shape x="814" y="303" name="Panel" id="0:2894">
+                <Rectangle width="228" height="342" cornerRadiusTL="14" name="Path" id="0:2895"/>
+                <Fill name="Fill" id="0:2896"><SolidColor colorValue="2622C55E" name="Color" id="0:2897"/></Fill>
+            </Shape>
+        </Node>
+
+        <Shape x="20" y="0" name="GridV1" id="0:2898"><Rectangle width="1" height="540" name="Path" id="0:2899"/><Fill name="Fill" id="0:2900"><SolidColor colorValue="26334155" name="Color" id="0:2901"/></Fill></Shape>
+        <Shape x="60" y="0" name="GridV2" id="0:2902"><Rectangle width="1" height="540" name="Path" id="0:2903"/><Fill name="Fill" id="0:2904"><SolidColor colorValue="26334155" name="Color" id="0:2905"/></Fill></Shape>
+        <Shape x="100" y="0" name="GridV3" id="0:2906"><Rectangle width="1" height="540" name="Path" id="0:2907"/><Fill name="Fill" id="0:2908"><SolidColor colorValue="26334155" name="Color" id="0:2909"/></Fill></Shape>
+        <Shape x="140" y="0" name="GridV4" id="0:2910"><Rectangle width="1" height="540" name="Path" id="0:2911"/><Fill name="Fill" id="0:2912"><SolidColor colorValue="26334155" name="Color" id="0:2913"/></Fill></Shape>
+        <Shape x="180" y="0" name="GridV5" id="0:2914"><Rectangle width="1" height="540" name="Path" id="0:2915"/><Fill name="Fill" id="0:2916"><SolidColor colorValue="26334155" name="Color" id="0:2917"/></Fill></Shape>
+        <Shape x="220" y="0" name="GridV6" id="0:2918"><Rectangle width="1" height="540" name="Path" id="0:2919"/><Fill name="Fill" id="0:2920"><SolidColor colorValue="26334155" name="Color" id="0:2921"/></Fill></Shape>
+        <Shape x="260" y="0" name="GridV7" id="0:2922"><Rectangle width="1" height="540" name="Path" id="0:2923"/><Fill name="Fill" id="0:2924"><SolidColor colorValue="26334155" name="Color" id="0:2925"/></Fill></Shape>
+        <Shape x="300" y="0" name="GridV8" id="0:2926"><Rectangle width="1" height="540" name="Path" id="0:2927"/><Fill name="Fill" id="0:2928"><SolidColor colorValue="26334155" name="Color" id="0:2929"/></Fill></Shape>
+        <Shape x="340" y="0" name="GridV9" id="0:2930"><Rectangle width="1" height="540" name="Path" id="0:2931"/><Fill name="Fill" id="0:2932"><SolidColor colorValue="26334155" name="Color" id="0:2933"/></Fill></Shape>
+        <Shape x="380" y="0" name="GridV10" id="0:2934"><Rectangle width="1" height="540" name="Path" id="0:2935"/><Fill name="Fill" id="0:2936"><SolidColor colorValue="26334155" name="Color" id="0:2937"/></Fill></Shape>
+        <Shape x="420" y="0" name="GridV11" id="0:2938"><Rectangle width="1" height="540" name="Path" id="0:2939"/><Fill name="Fill" id="0:2940"><SolidColor colorValue="26334155" name="Color" id="0:2941"/></Fill></Shape>
+        <Shape x="460" y="0" name="GridV12" id="0:2942"><Rectangle width="1" height="540" name="Path" id="0:2943"/><Fill name="Fill" id="0:2944"><SolidColor colorValue="26334155" name="Color" id="0:2945"/></Fill></Shape>
+        <Shape x="500" y="0" name="GridV13" id="0:2946"><Rectangle width="1" height="540" name="Path" id="0:2947"/><Fill name="Fill" id="0:2948"><SolidColor colorValue="26334155" name="Color" id="0:2949"/></Fill></Shape>
+        <Shape x="540" y="0" name="GridV14" id="0:2950"><Rectangle width="1" height="540" name="Path" id="0:2951"/><Fill name="Fill" id="0:2952"><SolidColor colorValue="26334155" name="Color" id="0:2953"/></Fill></Shape>
+        <Shape x="580" y="0" name="GridV15" id="0:2954"><Rectangle width="1" height="540" name="Path" id="0:2955"/><Fill name="Fill" id="0:2956"><SolidColor colorValue="26334155" name="Color" id="0:2957"/></Fill></Shape>
+        <Shape x="620" y="0" name="GridV16" id="0:2958"><Rectangle width="1" height="540" name="Path" id="0:2959"/><Fill name="Fill" id="0:2960"><SolidColor colorValue="26334155" name="Color" id="0:2961"/></Fill></Shape>
+        <Shape x="660" y="0" name="GridV17" id="0:2962"><Rectangle width="1" height="540" name="Path" id="0:2963"/><Fill name="Fill" id="0:2964"><SolidColor colorValue="26334155" name="Color" id="0:2965"/></Fill></Shape>
+        <Shape x="700" y="0" name="GridV18" id="0:2966"><Rectangle width="1" height="540" name="Path" id="0:2967"/><Fill name="Fill" id="0:2968"><SolidColor colorValue="26334155" name="Color" id="0:2969"/></Fill></Shape>
+        <Shape x="740" y="0" name="GridV19" id="0:2970"><Rectangle width="1" height="540" name="Path" id="0:2971"/><Fill name="Fill" id="0:2972"><SolidColor colorValue="26334155" name="Color" id="0:2973"/></Fill></Shape>
+        <Shape x="780" y="0" name="GridV20" id="0:2974"><Rectangle width="1" height="540" name="Path" id="0:2975"/><Fill name="Fill" id="0:2976"><SolidColor colorValue="26334155" name="Color" id="0:2977"/></Fill></Shape>
+        <Shape x="820" y="0" name="GridV21" id="0:2978"><Rectangle width="1" height="540" name="Path" id="0:2979"/><Fill name="Fill" id="0:2980"><SolidColor colorValue="26334155" name="Color" id="0:2981"/></Fill></Shape>
+        <Shape x="860" y="0" name="GridV22" id="0:2982"><Rectangle width="1" height="540" name="Path" id="0:2983"/><Fill name="Fill" id="0:2984"><SolidColor colorValue="26334155" name="Color" id="0:2985"/></Fill></Shape>
+        <Shape x="900" y="0" name="GridV23" id="0:2986"><Rectangle width="1" height="540" name="Path" id="0:2987"/><Fill name="Fill" id="0:2988"><SolidColor colorValue="26334155" name="Color" id="0:2989"/></Fill></Shape>
+        <Shape x="940" y="0" name="GridV24" id="0:2990"><Rectangle width="1" height="540" name="Path" id="0:2991"/><Fill name="Fill" id="0:2992"><SolidColor colorValue="26334155" name="Color" id="0:2993"/></Fill></Shape>
+
+        <Shape x="0" y="20" name="GridH1" id="0:2994"><Rectangle width="960" height="1" name="Path" id="0:2995"/><Fill name="Fill" id="0:2996"><SolidColor colorValue="26334155" name="Color" id="0:2997"/></Fill></Shape>
+        <Shape x="0" y="60" name="GridH2" id="0:2998"><Rectangle width="960" height="1" name="Path" id="0:2999"/><Fill name="Fill" id="0:3000"><SolidColor colorValue="26334155" name="Color" id="0:3001"/></Fill></Shape>
+        <Shape x="0" y="100" name="GridH3" id="0:3002"><Rectangle width="960" height="1" name="Path" id="0:3003"/><Fill name="Fill" id="0:3004"><SolidColor colorValue="26334155" name="Color" id="0:3005"/></Fill></Shape>
+        <Shape x="0" y="140" name="GridH4" id="0:3006"><Rectangle width="960" height="1" name="Path" id="0:3007"/><Fill name="Fill" id="0:3008"><SolidColor colorValue="26334155" name="Color" id="0:3009"/></Fill></Shape>
+        <Shape x="0" y="180" name="GridH5" id="0:3010"><Rectangle width="960" height="1" name="Path" id="0:3011"/><Fill name="Fill" id="0:3012"><SolidColor colorValue="26334155" name="Color" id="0:3013"/></Fill></Shape>
+        <Shape x="0" y="220" name="GridH6" id="0:3014"><Rectangle width="960" height="1" name="Path" id="0:3015"/><Fill name="Fill" id="0:3016"><SolidColor colorValue="26334155" name="Color" id="0:3017"/></Fill></Shape>
+        <Shape x="0" y="260" name="GridH7" id="0:3018"><Rectangle width="960" height="1" name="Path" id="0:3019"/><Fill name="Fill" id="0:3020"><SolidColor colorValue="26334155" name="Color" id="0:3021"/></Fill></Shape>
+        <Shape x="0" y="300" name="GridH8" id="0:3022"><Rectangle width="960" height="1" name="Path" id="0:3023"/><Fill name="Fill" id="0:3024"><SolidColor colorValue="26334155" name="Color" id="0:3025"/></Fill></Shape>
+        <Shape x="0" y="340" name="GridH9" id="0:3026"><Rectangle width="960" height="1" name="Path" id="0:3027"/><Fill name="Fill" id="0:3028"><SolidColor colorValue="26334155" name="Color" id="0:3029"/></Fill></Shape>
+        <Shape x="0" y="380" name="GridH10" id="0:3030"><Rectangle width="960" height="1" name="Path" id="0:3031"/><Fill name="Fill" id="0:3032"><SolidColor colorValue="26334155" name="Color" id="0:3033"/></Fill></Shape>
+        <Shape x="0" y="420" name="GridH11" id="0:3034"><Rectangle width="960" height="1" name="Path" id="0:3035"/><Fill name="Fill" id="0:3036"><SolidColor colorValue="26334155" name="Color" id="0:3037"/></Fill></Shape>
+        <Shape x="0" y="460" name="GridH12" id="0:3038"><Rectangle width="960" height="1" name="Path" id="0:3039"/><Fill name="Fill" id="0:3040"><SolidColor colorValue="26334155" name="Color" id="0:3041"/></Fill></Shape>
+        <Shape x="0" y="500" name="GridH13" id="0:3042"><Rectangle width="960" height="1" name="Path" id="0:3043"/><Fill name="Fill" id="0:3044"><SolidColor colorValue="26334155" name="Color" id="0:3045"/></Fill></Shape>
+
+        <!-- ============================== STATE MACHINE ============================== -->
+
+        <StateMachine name="SM_Main" id="0:2100">
+            <StateMachineNumber name="addrType" id="0:2101" value="0"/>
+
+            <StateMachineLayer name="Main" id="0:2103">
+                <AnyState x="140" y="-80" id="0:3046"/>
+                <ExitState x="260" y="-80" id="0:3047"/>
+                <EntryState x="140" y="40" id="0:3048">
+                    <StateTransition stateToId="0:2110" id="0:3049"/>
+                </EntryState>
+
+                <AnimationState x="320" y="40" animationId="0:2200" reset="true" id="0:2110">
+                    <StateTransition stateToId="0:2111" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3050">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="1" id="0:3051"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3052"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2112" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3053">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="2" id="0:3054"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3055"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2113" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3056">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="3" id="0:3057"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3058"/>
+                    </StateTransition>
+                </AnimationState>
+
+                <AnimationState x="520" y="40" animationId="0:2201" reset="true" id="0:2111">
+                    <StateTransition stateToId="0:2110" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3059">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="0" id="0:3060"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3061"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2112" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3062">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="2" id="0:3063"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3064"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2113" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3065">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="3" id="0:3066"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3067"/>
+                    </StateTransition>
+                </AnimationState>
+
+                <AnimationState x="720" y="40" animationId="0:2202" reset="true" id="0:2112">
+                    <StateTransition stateToId="0:2110" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3068">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="0" id="0:3069"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3070"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2111" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3071">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="1" id="0:3072"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3073"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2113" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3074">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="3" id="0:3075"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3076"/>
+                    </StateTransition>
+                </AnimationState>
+
+                <AnimationState x="920" y="40" animationId="0:2203" reset="true" id="0:2113">
+                    <StateTransition stateToId="0:2110" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3077">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="0" id="0:3078"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3079"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2111" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3080">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="1" id="0:3081"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3082"/>
+                    </StateTransition>
+                    <StateTransition stateToId="0:2112" duration="400" interpolationType="cubic" enableEarlyExit="true" id="0:3083">
+                        <TransitionNumberCondition inputId="0:2101" opValue="equal" value="2" id="0:3084"/>
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.2" y2="1" id="0:3085"/>
+                    </StateTransition>
+                </AnimationState>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <!-- ============================== ANIMATIONS ============================== -->
+
+        <LinearAnimation duration="1" name="S2_Idle" id="0:2200">
+            <KeyedObject objectId="0:2300" id="0:3086"><KeyedProperty property="opacity" id="0:3087"><KeyFrameDouble value="0.7" frame="0" interpolationType="hold" id="0:3088"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2301" id="0:3089"><KeyedProperty property="opacity" id="0:3090"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:3091"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2302" id="0:3092"><KeyedProperty property="opacity" id="0:3093"><KeyFrameDouble value="0.7" frame="0" interpolationType="hold" id="0:3094"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2303" id="0:3095"><KeyedProperty property="opacity" id="0:3096"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:3097"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2304" id="0:3098"><KeyedProperty property="opacity" id="0:3099"><KeyFrameDouble value="0.7" frame="0" interpolationType="hold" id="0:3100"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2305" id="0:3101"><KeyedProperty property="opacity" id="0:3102"><KeyFrameDouble value="0.8" frame="0" interpolationType="hold" id="0:3103"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2310" id="0:3104">
+                <KeyedProperty property="x" id="0:3105"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3106"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3107"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3108"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3109"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3110"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3111"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3112"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2311" id="0:3113">
+                <KeyedProperty property="x" id="0:3114"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3115"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3116"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3117"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3118"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3119"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3120"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3121"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2312" id="0:3122">
+                <KeyedProperty property="x" id="0:3123"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3124"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3125"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3126"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3127"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3128"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3129"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3130"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2313" id="0:3131">
+                <KeyedProperty property="x" id="0:3132"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3133"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3134"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3135"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3136"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3137"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3138"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3139"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2314" id="0:3140">
+                <KeyedProperty property="opacity" id="0:3141"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3142"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3143"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3144"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3145"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3146"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2315" id="0:3147">
+                <KeyedProperty property="opacity" id="0:3148"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3149"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3150"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3151"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3152"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3153"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2316" id="0:3154"><KeyedProperty property="opacity" id="0:3155"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3156"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2317" id="0:3157">
+                <KeyedProperty property="opacity" id="0:3158"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3159"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3160"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3161"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3162"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3163"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2318" id="0:3164">
+                <KeyedProperty property="opacity" id="0:3165"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3166"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3167"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3168"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3169"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3170"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2319" id="0:3171"><KeyedProperty property="colorValue" id="0:3172"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:3173"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="90" name="S2_LLA" id="0:2201">
+            <KeyedObject objectId="0:2300" id="0:3174"><KeyedProperty property="opacity" id="0:3175"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3176"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2301" id="0:3177"><KeyedProperty property="opacity" id="0:3178"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3179"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2302" id="0:3180"><KeyedProperty property="opacity" id="0:3181"><KeyFrameDouble value="0.25" frame="0" interpolationType="hold" id="0:3182"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2303" id="0:3183"><KeyedProperty property="opacity" id="0:3184"><KeyFrameDouble value="0.3" frame="0" interpolationType="hold" id="0:3185"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2304" id="0:3186"><KeyedProperty property="opacity" id="0:3187"><KeyFrameDouble value="0.25" frame="0" interpolationType="hold" id="0:3188"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2305" id="0:3189"><KeyedProperty property="opacity" id="0:3190"><KeyFrameDouble value="0.3" frame="0" interpolationType="hold" id="0:3191"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2310" id="0:3192">
+                <KeyedProperty property="x" id="0:3193"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3194"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3195"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3196"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3197"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3198"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3199"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3200"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2311" id="0:3201">
+                <KeyedProperty property="x" id="0:3202">
+                    <KeyFrameDouble value="131" frame="0" interpolationType="linear" id="0:3203"/>
+                    <KeyFrameDouble value="131" frame="10" interpolationType="linear" id="0:3204"/>
+                    <KeyFrameDouble value="174" frame="18" interpolationType="linear" id="0:3205"/>
+                    <KeyFrameDouble value="268" frame="32" interpolationType="linear" id="0:3206"/>
+                    <KeyFrameDouble value="294" frame="46" interpolationType="linear" id="0:3207"/>
+                    <KeyFrameDouble value="294" frame="90" interpolationType="hold" id="0:3208"/>
+                </KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3209"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3210"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3211"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3212"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3213"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3214"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2312" id="0:3215">
+                <KeyedProperty property="x" id="0:3216"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3217"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3218"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3219"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3220"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3221"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3222"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3223"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2313" id="0:3224">
+                <KeyedProperty property="x" id="0:3225"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3226"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3227"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3228"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3229"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3230"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3231"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3232"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2314" id="0:3233">
+                <KeyedProperty property="opacity" id="0:3234">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:3235"/>
+                    <KeyFrameDouble value="0" frame="38" interpolationType="linear" id="0:3236"/>
+                    <KeyFrameDouble value="1" frame="46" interpolationType="linear" id="0:3237"/>
+                    <KeyFrameDouble value="1" frame="90" interpolationType="hold" id="0:3238"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3239">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3240"/>
+                    <KeyFrameDouble value="1" frame="38" interpolationType="linear" id="0:3241"/>
+                    <KeyFrameDouble value="1.12" frame="50" interpolationType="linear" id="0:3242"/>
+                    <KeyFrameDouble value="1" frame="62" interpolationType="linear" id="0:3243"/>
+                    <KeyFrameDouble value="1" frame="90" interpolationType="hold" id="0:3244"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3245">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3246"/>
+                    <KeyFrameDouble value="1" frame="38" interpolationType="linear" id="0:3247"/>
+                    <KeyFrameDouble value="1.12" frame="50" interpolationType="linear" id="0:3248"/>
+                    <KeyFrameDouble value="1" frame="62" interpolationType="linear" id="0:3249"/>
+                    <KeyFrameDouble value="1" frame="90" interpolationType="hold" id="0:3250"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2315" id="0:3251">
+                <KeyedProperty property="opacity" id="0:3252"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3253"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3254"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3255"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3256"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3257"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2316" id="0:3258">
+                <KeyedProperty property="opacity" id="0:3259">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:3260"/>
+                    <KeyFrameDouble value="0" frame="44" interpolationType="linear" id="0:3261"/>
+                    <KeyFrameDouble value="1" frame="50" interpolationType="linear" id="0:3262"/>
+                    <KeyFrameDouble value="0.55" frame="62" interpolationType="linear" id="0:3263"/>
+                    <KeyFrameDouble value="0.95" frame="74" interpolationType="linear" id="0:3264"/>
+                    <KeyFrameDouble value="0.65" frame="90" interpolationType="hold" id="0:3265"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2317" id="0:3266">
+                <KeyedProperty property="opacity" id="0:3267"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3268"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3269"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3270"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3271"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3272"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2318" id="0:3273">
+                <KeyedProperty property="opacity" id="0:3274"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3275"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3276"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3277"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3278"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3279"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2319" id="0:3280"><KeyedProperty property="colorValue" id="0:3281"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:3282"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="110" name="S2_ULA" id="0:2202">
+            <KeyedObject objectId="0:2300" id="0:3283"><KeyedProperty property="opacity" id="0:3284"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3285"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2301" id="0:3286"><KeyedProperty property="opacity" id="0:3287"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3288"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2302" id="0:3289"><KeyedProperty property="opacity" id="0:3290"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3291"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2303" id="0:3292"><KeyedProperty property="opacity" id="0:3293"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3294"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2304" id="0:3295"><KeyedProperty property="opacity" id="0:3296"><KeyFrameDouble value="0.25" frame="0" interpolationType="hold" id="0:3297"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2305" id="0:3298"><KeyedProperty property="opacity" id="0:3299"><KeyFrameDouble value="0.3" frame="0" interpolationType="hold" id="0:3300"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2310" id="0:3301">
+                <KeyedProperty property="x" id="0:3302"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3303"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3304"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3305"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3306"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3307"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3308"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3309"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2311" id="0:3310">
+                <KeyedProperty property="x" id="0:3311"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3312"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3313"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3314"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3315"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3316"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3317"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3318"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2312" id="0:3319">
+                <KeyedProperty property="x" id="0:3320">
+                    <KeyFrameDouble value="131" frame="0" interpolationType="linear" id="0:3321"/>
+                    <KeyFrameDouble value="131" frame="10" interpolationType="linear" id="0:3322"/>
+                    <KeyFrameDouble value="174" frame="18" interpolationType="linear" id="0:3323"/>
+                    <KeyFrameDouble value="268" frame="32" interpolationType="linear" id="0:3324"/>
+                    <KeyFrameDouble value="356" frame="46" interpolationType="linear" id="0:3325"/>
+                    <KeyFrameDouble value="508" frame="62" interpolationType="linear" id="0:3326"/>
+                    <KeyFrameDouble value="560" frame="76" interpolationType="linear" id="0:3327"/>
+                    <KeyFrameDouble value="596" frame="88" interpolationType="linear" id="0:3328"/>
+                    <KeyFrameDouble value="600" frame="96" interpolationType="linear" id="0:3329"/>
+                    <KeyFrameDouble value="600" frame="110" interpolationType="hold" id="0:3330"/>
+                </KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3331"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3332"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3333"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3334"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3335"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3336"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2313" id="0:3337">
+                <KeyedProperty property="x" id="0:3338"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3339"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3340"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3341"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3342"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3343"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3344"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3345"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2314" id="0:3346">
+                <KeyedProperty property="opacity" id="0:3347"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3348"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3349"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3350"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3351"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3352"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2315" id="0:3353">
+                <KeyedProperty property="opacity" id="0:3354">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:3355"/>
+                    <KeyFrameDouble value="0" frame="80" interpolationType="linear" id="0:3356"/>
+                    <KeyFrameDouble value="1" frame="90" interpolationType="linear" id="0:3357"/>
+                    <KeyFrameDouble value="1" frame="110" interpolationType="hold" id="0:3358"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3359">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3360"/>
+                    <KeyFrameDouble value="1" frame="80" interpolationType="linear" id="0:3361"/>
+                    <KeyFrameDouble value="1.12" frame="100" interpolationType="linear" id="0:3362"/>
+                    <KeyFrameDouble value="1" frame="110" interpolationType="hold" id="0:3363"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3364">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3365"/>
+                    <KeyFrameDouble value="1" frame="80" interpolationType="linear" id="0:3366"/>
+                    <KeyFrameDouble value="1.12" frame="100" interpolationType="linear" id="0:3367"/>
+                    <KeyFrameDouble value="1" frame="110" interpolationType="hold" id="0:3368"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2316" id="0:3369"><KeyedProperty property="opacity" id="0:3370"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3371"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2317" id="0:3372">
+                <KeyedProperty property="opacity" id="0:3373"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3374"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3375"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3376"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3377"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3378"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2318" id="0:3379">
+                <KeyedProperty property="opacity" id="0:3380">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:3381"/>
+                    <KeyFrameDouble value="0" frame="52" interpolationType="linear" id="0:3382"/>
+                    <KeyFrameDouble value="1" frame="60" interpolationType="linear" id="0:3383"/>
+                    <KeyFrameDouble value="1" frame="110" interpolationType="hold" id="0:3384"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3385">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3386"/>
+                    <KeyFrameDouble value="1" frame="52" interpolationType="linear" id="0:3387"/>
+                    <KeyFrameDouble value="1.12" frame="62" interpolationType="linear" id="0:3388"/>
+                    <KeyFrameDouble value="1" frame="74" interpolationType="linear" id="0:3389"/>
+                    <KeyFrameDouble value="1" frame="110" interpolationType="hold" id="0:3390"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3391">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3392"/>
+                    <KeyFrameDouble value="1" frame="52" interpolationType="linear" id="0:3393"/>
+                    <KeyFrameDouble value="1.12" frame="62" interpolationType="linear" id="0:3394"/>
+                    <KeyFrameDouble value="1" frame="74" interpolationType="linear" id="0:3395"/>
+                    <KeyFrameDouble value="1" frame="110" interpolationType="hold" id="0:3396"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2319" id="0:3397">
+                <KeyedProperty property="colorValue" id="0:3398">
+                    <KeyFrameColor value="FF94A3B8" frame="0" interpolationType="linear" id="0:3399"/>
+                    <KeyFrameColor value="FF94A3B8" frame="52" interpolationType="linear" id="0:3400"/>
+                    <KeyFrameColor value="FF22C55E" frame="60" interpolationType="linear" id="0:3401"/>
+                    <KeyFrameColor value="FF22C55E" frame="110" interpolationType="hold" id="0:3402"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="120" name="S2_GUA" id="0:2203">
+            <KeyedObject objectId="0:2300" id="0:3403"><KeyedProperty property="opacity" id="0:3404"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3405"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2301" id="0:3406"><KeyedProperty property="opacity" id="0:3407"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3408"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2302" id="0:3409"><KeyedProperty property="opacity" id="0:3410"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3411"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2303" id="0:3412"><KeyedProperty property="opacity" id="0:3413"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3414"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2304" id="0:3415"><KeyedProperty property="opacity" id="0:3416"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3417"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2305" id="0:3418"><KeyedProperty property="opacity" id="0:3419"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3420"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2310" id="0:3421">
+                <KeyedProperty property="x" id="0:3422"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3423"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3424"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3425"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3426"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3427"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3428"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3429"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2311" id="0:3430">
+                <KeyedProperty property="x" id="0:3431"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3432"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3433"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3434"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3435"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3436"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3437"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3438"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2312" id="0:3439">
+                <KeyedProperty property="x" id="0:3440"><KeyFrameDouble value="131" frame="0" interpolationType="hold" id="0:3441"/></KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3442"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3443"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3444"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3445"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3446"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3447"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2313" id="0:3448">
+                <KeyedProperty property="x" id="0:3449">
+                    <KeyFrameDouble value="131" frame="0" interpolationType="linear" id="0:3450"/>
+                    <KeyFrameDouble value="131" frame="10" interpolationType="linear" id="0:3451"/>
+                    <KeyFrameDouble value="174" frame="18" interpolationType="linear" id="0:3452"/>
+                    <KeyFrameDouble value="268" frame="32" interpolationType="linear" id="0:3453"/>
+                    <KeyFrameDouble value="356" frame="46" interpolationType="linear" id="0:3454"/>
+                    <KeyFrameDouble value="508" frame="58" interpolationType="linear" id="0:3455"/>
+                    <KeyFrameDouble value="660" frame="72" interpolationType="linear" id="0:3456"/>
+                    <KeyFrameDouble value="760" frame="86" interpolationType="linear" id="0:3457"/>
+                    <KeyFrameDouble value="800" frame="98" interpolationType="linear" id="0:3458"/>
+                    <KeyFrameDouble value="800" frame="120" interpolationType="hold" id="0:3459"/>
+                </KeyedProperty>
+                <KeyedProperty property="opacity" id="0:3460"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3461"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3462"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3463"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3464"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3465"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2314" id="0:3466">
+                <KeyedProperty property="opacity" id="0:3467"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3468"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3469"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3470"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3471"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3472"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2315" id="0:3473">
+                <KeyedProperty property="opacity" id="0:3474"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3475"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3476"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3477"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3478"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3479"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2316" id="0:3480"><KeyedProperty property="opacity" id="0:3481"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3482"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:2317" id="0:3483">
+                <KeyedProperty property="opacity" id="0:3484">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:3485"/>
+                    <KeyFrameDouble value="0" frame="96" interpolationType="linear" id="0:3486"/>
+                    <KeyFrameDouble value="1" frame="102" interpolationType="linear" id="0:3487"/>
+                    <KeyFrameDouble value="0.7" frame="112" interpolationType="linear" id="0:3488"/>
+                    <KeyFrameDouble value="0.8" frame="120" interpolationType="hold" id="0:3489"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3490">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3491"/>
+                    <KeyFrameDouble value="0.85" frame="96" interpolationType="linear" id="0:3492"/>
+                    <KeyFrameDouble value="1.3" frame="112" interpolationType="linear" id="0:3493"/>
+                    <KeyFrameDouble value="1.45" frame="120" interpolationType="hold" id="0:3494"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3495">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="linear" id="0:3496"/>
+                    <KeyFrameDouble value="0.85" frame="96" interpolationType="linear" id="0:3497"/>
+                    <KeyFrameDouble value="1.3" frame="112" interpolationType="linear" id="0:3498"/>
+                    <KeyFrameDouble value="1.45" frame="120" interpolationType="hold" id="0:3499"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2318" id="0:3500">
+                <KeyedProperty property="opacity" id="0:3501"><KeyFrameDouble value="0" frame="0" interpolationType="hold" id="0:3502"/></KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:3503"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3504"/></KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:3505"><KeyFrameDouble value="1" frame="0" interpolationType="hold" id="0:3506"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:2319" id="0:3507"><KeyedProperty property="colorValue" id="0:3508"><KeyFrameColor value="FF94A3B8" frame="0" interpolationType="hold" id="0:3509"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+
+    <FontAsset file="fonts/ChakraPetch-Regular.ttf" name="Chakra Petch Regular" id="0:300"/>
+    <FontAsset file="fonts/ChakraPetch-Bold.ttf" name="Chakra Petch Bold" id="0:301"/>
+</Rive>

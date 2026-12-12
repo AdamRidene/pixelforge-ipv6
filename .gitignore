@@ -1,0 +1,11 @@
+build/
+node_modules/
+web/node_modules/
+web/dist/
+dist/
+.DS_Store
+*.pkt
+*.pdf
+*.zip
+AGENTS.md
+CLAUDE.md

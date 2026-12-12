@@ -1,0 +1,7 @@
+name: pixelforge-ipv6
+logs:
+  file: build/rive.log
+  problems: build/problems.log
+push:
+  projectId: 876081
+  fileId: 2792498
